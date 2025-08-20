@@ -1,0 +1,1128 @@
+2025-08-20 17:36:53,729 - __main__ - ERROR - TELEGRAM_BOT_TOKEN is required but not set
+2025-08-20 17:36:53,853 - __main__ - ERROR - TELEGRAM_BOT_TOKEN is required but not set
+2025-08-20 17:38:46,620 - __main__ - ERROR - TELEGRAM_BOT_TOKEN is required but not set
+2025-08-20 17:38:46,958 - __main__ - ERROR - TELEGRAM_BOT_TOKEN is required but not set
+2025-08-20 17:39:19,669 - __main__ - INFO - Starting Blast.fun Trending Tokens Bot...
+2025-08-20 17:39:19,669 - __main__ - INFO - Target channel: 1002838480121
+2025-08-20 17:39:19,670 - __main__ - INFO - Posting interval: 6 hours
+2025-08-20 17:39:20,005 - __main__ - INFO - Testing API connection...
+2025-08-20 17:39:20,005 - api_client - INFO - Making API request to: https://steep-thunder-1d39.vapexmeli1.workers.dev/ (attempt 1)
+2025-08-20 17:39:20,391 - __main__ - INFO - Starting Blast.fun Trending Tokens Bot...
+2025-08-20 17:39:20,391 - __main__ - INFO - Target channel: 1002838480121
+2025-08-20 17:39:20,392 - __main__ - INFO - Posting interval: 6 hours
+2025-08-20 17:39:20,472 - __main__ - INFO - Testing API connection...
+2025-08-20 17:39:20,473 - api_client - INFO - Making API request to: https://steep-thunder-1d39.vapexmeli1.workers.dev/ (attempt 1)
+2025-08-20 17:39:20,776 - api_client - INFO - API request successful: 200
+2025-08-20 17:39:20,776 - api_client - WARNING - Token missing required fields: dict_keys(['pools', 'total', 'page', 'pageSize'])
+2025-08-20 17:39:20,777 - api_client - INFO - Successfully processed 0 tokens
+2025-08-20 17:39:20,777 - __main__ - WARNING - API connection test returned no data
+2025-08-20 17:39:20,777 - __main__ - INFO - Sending initial test message...
+2025-08-20 17:39:20,777 - telegram_bot - INFO - Fetching trending tokens data...
+2025-08-20 17:39:20,777 - api_client - INFO - Making API request to: https://steep-thunder-1d39.vapexmeli1.workers.dev/ (attempt 1)
+2025-08-20 17:39:21,076 - api_client - INFO - API request successful: 200
+2025-08-20 17:39:21,078 - api_client - WARNING - Token missing required fields: dict_keys(['pools', 'total', 'page', 'pageSize'])
+2025-08-20 17:39:21,078 - api_client - INFO - Successfully processed 0 tokens
+2025-08-20 17:39:21,171 - api_client - INFO - API request successful: 200
+2025-08-20 17:39:21,172 - api_client - WARNING - Token missing required fields: dict_keys(['pools', 'total', 'page', 'pageSize'])
+2025-08-20 17:39:21,172 - api_client - INFO - Successfully processed 0 tokens
+2025-08-20 17:39:21,172 - __main__ - WARNING - API connection test returned no data
+2025-08-20 17:39:21,172 - __main__ - INFO - Sending initial test message...
+2025-08-20 17:39:21,172 - telegram_bot - INFO - Fetching trending tokens data...
+2025-08-20 17:39:21,172 - api_client - INFO - Making API request to: https://steep-thunder-1d39.vapexmeli1.workers.dev/ (attempt 1)
+2025-08-20 17:39:21,461 - api_client - INFO - API request successful: 200
+2025-08-20 17:39:21,461 - api_client - WARNING - Token missing required fields: dict_keys(['pools', 'total', 'page', 'pageSize'])
+2025-08-20 17:39:21,461 - api_client - INFO - Successfully processed 0 tokens
+2025-08-20 17:39:23,513 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8475181976:AAF0JjRZvSW6TLdHQqGOs1po7v4vwJwKTKk/sendMessage "HTTP/1.1 400 Bad Request"
+2025-08-20 17:39:23,513 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8475181976:AAF0JjRZvSW6TLdHQqGOs1po7v4vwJwKTKk/sendMessage "HTTP/1.1 400 Bad Request"
+2025-08-20 17:39:23,514 - telegram_bot - ERROR - Channel not found: 1002838480121
+2025-08-20 17:39:23,514 - telegram_bot - ERROR - Channel not found: 1002838480121
+2025-08-20 17:39:23,514 - __main__ - INFO - Starting automated scheduler...
+2025-08-20 17:39:23,514 - __main__ - INFO - Starting automated scheduler...
+2025-08-20 17:39:23,514 - scheduler - INFO - Starting bot scheduler...
+2025-08-20 17:39:23,514 - scheduler - INFO - Starting bot scheduler...
+2025-08-20 17:39:23,987 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8475181976:AAF0JjRZvSW6TLdHQqGOs1po7v4vwJwKTKk/sendMessage "HTTP/1.1 400 Bad Request"
+2025-08-20 17:39:23,988 - telegram_bot - ERROR - Channel not found: 1002838480121
+2025-08-20 17:39:23,989 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2025-08-20 17:39:23,989 - scheduler - INFO - Scheduled job added: trending_update_interval
+2025-08-20 17:39:23,989 - scheduler - INFO - Sending immediate update...
+2025-08-20 17:39:23,989 - telegram_bot - INFO - Fetching trending tokens data...
+2025-08-20 17:39:23,989 - api_client - INFO - Making API request to: https://steep-thunder-1d39.vapexmeli1.workers.dev/ (attempt 1)
+2025-08-20 17:39:23,992 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8475181976:AAF0JjRZvSW6TLdHQqGOs1po7v4vwJwKTKk/sendMessage "HTTP/1.1 400 Bad Request"
+2025-08-20 17:39:23,992 - telegram_bot - ERROR - Channel not found: 1002838480121
+2025-08-20 17:39:23,993 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2025-08-20 17:39:23,993 - scheduler - INFO - Scheduled job added: trending_update_interval
+2025-08-20 17:39:23,993 - scheduler - INFO - Sending immediate update...
+2025-08-20 17:39:23,993 - telegram_bot - INFO - Fetching trending tokens data...
+2025-08-20 17:39:23,993 - api_client - INFO - Making API request to: https://steep-thunder-1d39.vapexmeli1.workers.dev/ (attempt 1)
+2025-08-20 17:39:24,193 - api_client - INFO - API request successful: 200
+2025-08-20 17:39:24,194 - api_client - WARNING - Token missing required fields: dict_keys(['pools', 'total', 'page', 'pageSize'])
+2025-08-20 17:39:24,194 - api_client - INFO - Successfully processed 0 tokens
+2025-08-20 17:39:24,199 - api_client - INFO - API request successful: 200
+2025-08-20 17:39:24,199 - api_client - WARNING - Token missing required fields: dict_keys(['pools', 'total', 'page', 'pageSize'])
+2025-08-20 17:39:24,199 - api_client - INFO - Successfully processed 0 tokens
+2025-08-20 17:39:24,687 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8475181976:AAF0JjRZvSW6TLdHQqGOs1po7v4vwJwKTKk/sendMessage "HTTP/1.1 400 Bad Request"
+2025-08-20 17:39:24,688 - telegram_bot - ERROR - Channel not found: 1002838480121
+2025-08-20 17:39:24,689 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8475181976:AAF0JjRZvSW6TLdHQqGOs1po7v4vwJwKTKk/sendMessage "HTTP/1.1 400 Bad Request"
+2025-08-20 17:39:24,689 - telegram_bot - ERROR - Channel not found: 1002838480121
+2025-08-20 17:39:24,690 - apscheduler.scheduler - INFO - Added job "Trending Tokens Update" to job store "default"
+2025-08-20 17:39:24,690 - apscheduler.scheduler - INFO - Scheduler started
+2025-08-20 17:39:24,690 - apscheduler.scheduler - INFO - Added job "Trending Tokens Update" to job store "default"
+2025-08-20 17:39:24,690 - scheduler - INFO - Scheduler started successfully
+2025-08-20 17:39:24,690 - apscheduler.scheduler - INFO - Scheduler started
+2025-08-20 17:39:24,690 - scheduler - INFO - Next update scheduled for: 2025-08-20 23:39:23 UTC
+2025-08-20 17:39:24,690 - scheduler - INFO - Scheduler started successfully
+2025-08-20 17:39:24,690 - scheduler - INFO - Next update scheduled for: 2025-08-20 23:39:23 UTC
+2025-08-20 17:39:41,503 - __main__ - INFO - Starting Blast.fun Trending Tokens Bot...
+2025-08-20 17:39:41,503 - __main__ - INFO - Target channel: 1002838480121
+2025-08-20 17:39:41,503 - __main__ - INFO - Posting interval: 6 hours
+2025-08-20 17:39:41,584 - __main__ - INFO - Testing API connection...
+2025-08-20 17:39:41,585 - api_client - INFO - Making API request to: https://steep-thunder-1d39.vapexmeli1.workers.dev/ (attempt 1)
+2025-08-20 17:39:42,202 - api_client - INFO - API request successful: 200
+2025-08-20 17:39:42,204 - api_client - WARNING - Token missing required fields: dict_keys(['__typename', 'poolId', 'bondingCurve', 'coinBalance', 'coinType', 'createdAt', 'creatorAddress', 'metadata', 'quoteBalance', 'migrated', 'canMigrate', 'nsfw', 'lastTradeAt', 'publicKey', 'innerState', 'isProtected', 'creatorData', 'marketData', 'coinMetadata'])
+2025-08-20 17:39:42,205 - api_client - WARNING - Token missing required fields: dict_keys(['__typename', 'poolId', 'bondingCurve', 'coinBalance', 'coinType', 'createdAt', 'creatorAddress', 'metadata', 'quoteBalance', 'migrated', 'canMigrate', 'nsfw', 'lastTradeAt', 'publicKey', 'innerState', 'isProtected', 'creatorData', 'marketData', 'coinMetadata'])
+2025-08-20 17:39:42,206 - api_client - WARNING - Token missing required fields: dict_keys(['__typename', 'poolId', 'bondingCurve', 'coinBalance', 'coinType', 'createdAt', 'creatorAddress', 'metadata', 'quoteBalance', 'migrated', 'canMigrate', 'nsfw', 'lastTradeAt', 'publicKey', 'innerState', 'isProtected', 'coinMetadata', 'creatorData', 'marketData'])
+2025-08-20 17:39:42,207 - api_client - WARNING - Token missing required fields: dict_keys(['__typename', 'poolId', 'bondingCurve', 'coinBalance', 'coinType', 'createdAt', 'creatorAddress', 'metadata', 'quoteBalance', 'migrated', 'canMigrate', 'nsfw', 'lastTradeAt', 'publicKey', 'innerState', 'isProtected', 'coinMetadata', 'creatorData', 'marketData'])
+2025-08-20 17:39:42,208 - api_client - WARNING - Token missing required fields: dict_keys(['__typename', 'poolId', 'bondingCurve', 'coinBalance', 'coinType', 'createdAt', 'creatorAddress', 'metadata', 'quoteBalance', 'migrated', 'canMigrate', 'nsfw', 'lastTradeAt', 'publicKey', 'innerState', 'isProtected', 'coinMetadata', 'creatorData', 'marketData'])
+2025-08-20 17:39:42,209 - api_client - WARNING - Token missing required fields: dict_keys(['__typename', 'poolId', 'bondingCurve', 'coinBalance', 'coinType', 'createdAt', 'creatorAddress', 'metadata', 'quoteBalance', 'migrated', 'canMigrate', 'nsfw', 'lastTradeAt', 'publicKey', 'innerState', 'isProtected', 'coinMetadata', 'creatorData', 'marketData'])
+2025-08-20 17:39:42,215 - api_client - WARNING - Token missing required fields: dict_keys(['__typename', 'poolId', 'bondingCurve', 'coinBalance', 'coinType', 'createdAt', 'creatorAddress', 'metadata', 'quoteBalance', 'migrated', 'canMigrate', 'nsfw', 'lastTradeAt', 'publicKey', 'innerState', 'isProtected', 'coinMetadata', 'creatorData', 'marketData'])
+2025-08-20 17:39:42,215 - api_client - WARNING - Token missing required fields: dict_keys(['__typename', 'poolId', 'bondingCurve', 'coinBalance', 'coinType', 'createdAt', 'creatorAddress', 'metadata', 'quoteBalance', 'migrated', 'canMigrate', 'nsfw', 'lastTradeAt', 'publicKey', 'innerState', 'isProtected', 'coinMetadata', 'creatorData', 'marketData'])
+2025-08-20 17:39:42,215 - api_client - WARNING - Token missing required fields: dict_keys(['__typename', 'poolId', 'bondingCurve', 'coinBalance', 'coinType', 'createdAt', 'creatorAddress', 'metadata', 'quoteBalance', 'migrated', 'canMigrate', 'nsfw', 'lastTradeAt', 'publicKey', 'innerState', 'isProtected', 'coinMetadata', 'creatorData', 'marketData'])
+2025-08-20 17:39:42,215 - api_client - WARNING - Token missing required fields: dict_keys(['__typename', 'poolId', 'bondingCurve', 'coinBalance', 'coinType', 'createdAt', 'creatorAddress', 'metadata', 'quoteBalance', 'migrated', 'canMigrate', 'nsfw', 'lastTradeAt', 'publicKey', 'innerState', 'isProtected', 'coinMetadata', 'creatorData', 'marketData'])
+2025-08-20 17:39:42,215 - api_client - WARNING - Token missing required fields: dict_keys(['__typename', 'poolId', 'bondingCurve', 'coinBalance', 'coinType', 'createdAt', 'creatorAddress', 'metadata', 'quoteBalance', 'migrated', 'canMigrate', 'nsfw', 'lastTradeAt', 'publicKey', 'innerState', 'isProtected', 'coinMetadata', 'creatorData', 'marketData'])
+2025-08-20 17:39:42,215 - api_client - WARNING - Token missing required fields: dict_keys(['__typename', 'poolId', 'bondingCurve', 'coinBalance', 'coinType', 'createdAt', 'creatorAddress', 'metadata', 'quoteBalance', 'migrated', 'canMigrate', 'nsfw', 'lastTradeAt', 'publicKey', 'innerState', 'isProtected', 'coinMetadata', 'creatorData', 'marketData'])
+2025-08-20 17:39:42,215 - api_client - WARNING - Token missing required fields: dict_keys(['__typename', 'poolId', 'bondingCurve', 'coinBalance', 'coinType', 'createdAt', 'creatorAddress', 'metadata', 'quoteBalance', 'migrated', 'canMigrate', 'nsfw', 'lastTradeAt', 'publicKey', 'innerState', 'isProtected', 'coinMetadata', 'creatorData', 'marketData'])
+2025-08-20 17:39:42,218 - api_client - WARNING - Token missing required fields: dict_keys(['__typename', 'poolId', 'bondingCurve', 'coinBalance', 'coinType', 'createdAt', 'creatorAddress', 'metadata', 'quoteBalance', 'migrated', 'canMigrate', 'nsfw', 'lastTradeAt', 'publicKey', 'innerState', 'isProtected', 'coinMetadata', 'creatorData', 'marketData'])
+2025-08-20 17:39:42,218 - api_client - WARNING - Token missing required fields: dict_keys(['__typename', 'poolId', 'bondingCurve', 'coinBalance', 'coinType', 'createdAt', 'creatorAddress', 'metadata', 'quoteBalance', 'migrated', 'canMigrate', 'nsfw', 'lastTradeAt', 'publicKey', 'innerState', 'isProtected', 'coinMetadata', 'creatorData', 'marketData'])
+2025-08-20 17:39:42,218 - api_client - WARNING - Token missing required fields: dict_keys(['__typename', 'poolId', 'bondingCurve', 'coinBalance', 'coinType', 'createdAt', 'creatorAddress', 'metadata', 'quoteBalance', 'migrated', 'canMigrate', 'nsfw', 'lastTradeAt', 'publicKey', 'innerState', 'isProtected', 'coinMetadata', 'creatorData', 'marketData'])
+2025-08-20 17:39:42,218 - api_client - WARNING - Token missing required fields: dict_keys(['__typename', 'poolId', 'bondingCurve', 'coinBalance', 'coinType', 'createdAt', 'creatorAddress', 'metadata', 'quoteBalance', 'migrated', 'canMigrate', 'nsfw', 'lastTradeAt', 'publicKey', 'innerState', 'isProtected', 'coinMetadata', 'creatorData', 'marketData'])
+2025-08-20 17:39:42,218 - api_client - WARNING - Token missing required fields: dict_keys(['__typename', 'poolId', 'bondingCurve', 'coinBalance', 'coinType', 'createdAt', 'creatorAddress', 'metadata', 'quoteBalance', 'migrated', 'canMigrate', 'nsfw', 'lastTradeAt', 'publicKey', 'innerState', 'isProtected', 'coinMetadata', 'creatorData', 'marketData'])
+2025-08-20 17:39:42,219 - api_client - WARNING - Token missing required fields: dict_keys(['__typename', 'poolId', 'bondingCurve', 'coinBalance', 'coinType', 'createdAt', 'creatorAddress', 'metadata', 'quoteBalance', 'migrated', 'canMigrate', 'nsfw', 'lastTradeAt', 'publicKey', 'innerState', 'isProtected', 'coinMetadata', 'creatorData', 'marketData'])
+2025-08-20 17:39:42,219 - api_client - WARNING - Token missing required fields: dict_keys(['__typename', 'poolId', 'bondingCurve', 'coinBalance', 'coinType', 'createdAt', 'creatorAddress', 'metadata', 'quoteBalance', 'migrated', 'canMigrate', 'nsfw', 'lastTradeAt', 'publicKey', 'innerState', 'isProtected', 'coinMetadata', 'creatorData', 'marketData'])
+2025-08-20 17:39:42,219 - api_client - INFO - Successfully processed 0 tokens
+2025-08-20 17:39:42,219 - __main__ - WARNING - API connection test returned no data
+2025-08-20 17:39:42,219 - __main__ - INFO - Sending initial test message...
+2025-08-20 17:39:42,219 - telegram_bot - INFO - Fetching trending tokens data...
+2025-08-20 17:39:42,219 - api_client - INFO - Making API request to: https://steep-thunder-1d39.vapexmeli1.workers.dev/ (attempt 1)
+2025-08-20 17:39:42,450 - api_client - INFO - API request successful: 200
+2025-08-20 17:39:42,460 - api_client - WARNING - Token missing required fields: dict_keys(['__typename', 'poolId', 'bondingCurve', 'coinBalance', 'coinType', 'createdAt', 'creatorAddress', 'metadata', 'quoteBalance', 'migrated', 'canMigrate', 'nsfw', 'lastTradeAt', 'publicKey', 'innerState', 'isProtected', 'creatorData', 'marketData', 'coinMetadata'])
+2025-08-20 17:39:42,464 - api_client - WARNING - Token missing required fields: dict_keys(['__typename', 'poolId', 'bondingCurve', 'coinBalance', 'coinType', 'createdAt', 'creatorAddress', 'metadata', 'quoteBalance', 'migrated', 'canMigrate', 'nsfw', 'lastTradeAt', 'publicKey', 'innerState', 'isProtected', 'creatorData', 'marketData', 'coinMetadata'])
+2025-08-20 17:39:42,464 - api_client - WARNING - Token missing required fields: dict_keys(['__typename', 'poolId', 'bondingCurve', 'coinBalance', 'coinType', 'createdAt', 'creatorAddress', 'metadata', 'quoteBalance', 'migrated', 'canMigrate', 'nsfw', 'lastTradeAt', 'publicKey', 'innerState', 'isProtected', 'coinMetadata', 'creatorData', 'marketData'])
+2025-08-20 17:39:42,465 - api_client - WARNING - Token missing required fields: dict_keys(['__typename', 'poolId', 'bondingCurve', 'coinBalance', 'coinType', 'createdAt', 'creatorAddress', 'metadata', 'quoteBalance', 'migrated', 'canMigrate', 'nsfw', 'lastTradeAt', 'publicKey', 'innerState', 'isProtected', 'coinMetadata', 'creatorData', 'marketData'])
+2025-08-20 17:39:42,465 - api_client - WARNING - Token missing required fields: dict_keys(['__typename', 'poolId', 'bondingCurve', 'coinBalance', 'coinType', 'createdAt', 'creatorAddress', 'metadata', 'quoteBalance', 'migrated', 'canMigrate', 'nsfw', 'lastTradeAt', 'publicKey', 'innerState', 'isProtected', 'coinMetadata', 'creatorData', 'marketData'])
+2025-08-20 17:39:42,466 - api_client - WARNING - Token missing required fields: dict_keys(['__typename', 'poolId', 'bondingCurve', 'coinBalance', 'coinType', 'createdAt', 'creatorAddress', 'metadata', 'quoteBalance', 'migrated', 'canMigrate', 'nsfw', 'lastTradeAt', 'publicKey', 'innerState', 'isProtected', 'coinMetadata', 'creatorData', 'marketData'])
+2025-08-20 17:39:42,466 - api_client - WARNING - Token missing required fields: dict_keys(['__typename', 'poolId', 'bondingCurve', 'coinBalance', 'coinType', 'createdAt', 'creatorAddress', 'metadata', 'quoteBalance', 'migrated', 'canMigrate', 'nsfw', 'lastTradeAt', 'publicKey', 'innerState', 'isProtected', 'coinMetadata', 'creatorData', 'marketData'])
+2025-08-20 17:39:42,467 - api_client - WARNING - Token missing required fields: dict_keys(['__typename', 'poolId', 'bondingCurve', 'coinBalance', 'coinType', 'createdAt', 'creatorAddress', 'metadata', 'quoteBalance', 'migrated', 'canMigrate', 'nsfw', 'lastTradeAt', 'publicKey', 'innerState', 'isProtected', 'coinMetadata', 'creatorData', 'marketData'])
+2025-08-20 17:39:42,467 - api_client - WARNING - Token missing required fields: dict_keys(['__typename', 'poolId', 'bondingCurve', 'coinBalance', 'coinType', 'createdAt', 'creatorAddress', 'metadata', 'quoteBalance', 'migrated', 'canMigrate', 'nsfw', 'lastTradeAt', 'publicKey', 'innerState', 'isProtected', 'coinMetadata', 'creatorData', 'marketData'])
+2025-08-20 17:39:42,468 - api_client - WARNING - Token missing required fields: dict_keys(['__typename', 'poolId', 'bondingCurve', 'coinBalance', 'coinType', 'createdAt', 'creatorAddress', 'metadata', 'quoteBalance', 'migrated', 'canMigrate', 'nsfw', 'lastTradeAt', 'publicKey', 'innerState', 'isProtected', 'coinMetadata', 'creatorData', 'marketData'])
+2025-08-20 17:39:42,468 - api_client - WARNING - Token missing required fields: dict_keys(['__typename', 'poolId', 'bondingCurve', 'coinBalance', 'coinType', 'createdAt', 'creatorAddress', 'metadata', 'quoteBalance', 'migrated', 'canMigrate', 'nsfw', 'lastTradeAt', 'publicKey', 'innerState', 'isProtected', 'coinMetadata', 'creatorData', 'marketData'])
+2025-08-20 17:39:42,468 - api_client - WARNING - Token missing required fields: dict_keys(['__typename', 'poolId', 'bondingCurve', 'coinBalance', 'coinType', 'createdAt', 'creatorAddress', 'metadata', 'quoteBalance', 'migrated', 'canMigrate', 'nsfw', 'lastTradeAt', 'publicKey', 'innerState', 'isProtected', 'coinMetadata', 'creatorData', 'marketData'])
+2025-08-20 17:39:42,468 - api_client - WARNING - Token missing required fields: dict_keys(['__typename', 'poolId', 'bondingCurve', 'coinBalance', 'coinType', 'createdAt', 'creatorAddress', 'metadata', 'quoteBalance', 'migrated', 'canMigrate', 'nsfw', 'lastTradeAt', 'publicKey', 'innerState', 'isProtected', 'coinMetadata', 'creatorData', 'marketData'])
+2025-08-20 17:39:42,468 - api_client - WARNING - Token missing required fields: dict_keys(['__typename', 'poolId', 'bondingCurve', 'coinBalance', 'coinType', 'createdAt', 'creatorAddress', 'metadata', 'quoteBalance', 'migrated', 'canMigrate', 'nsfw', 'lastTradeAt', 'publicKey', 'innerState', 'isProtected', 'coinMetadata', 'creatorData', 'marketData'])
+2025-08-20 17:39:42,468 - api_client - WARNING - Token missing required fields: dict_keys(['__typename', 'poolId', 'bondingCurve', 'coinBalance', 'coinType', 'createdAt', 'creatorAddress', 'metadata', 'quoteBalance', 'migrated', 'canMigrate', 'nsfw', 'lastTradeAt', 'publicKey', 'innerState', 'isProtected', 'coinMetadata', 'creatorData', 'marketData'])
+2025-08-20 17:39:42,469 - api_client - WARNING - Token missing required fields: dict_keys(['__typename', 'poolId', 'bondingCurve', 'coinBalance', 'coinType', 'createdAt', 'creatorAddress', 'metadata', 'quoteBalance', 'migrated', 'canMigrate', 'nsfw', 'lastTradeAt', 'publicKey', 'innerState', 'isProtected', 'coinMetadata', 'creatorData', 'marketData'])
+2025-08-20 17:39:42,469 - api_client - WARNING - Token missing required fields: dict_keys(['__typename', 'poolId', 'bondingCurve', 'coinBalance', 'coinType', 'createdAt', 'creatorAddress', 'metadata', 'quoteBalance', 'migrated', 'canMigrate', 'nsfw', 'lastTradeAt', 'publicKey', 'innerState', 'isProtected', 'coinMetadata', 'creatorData', 'marketData'])
+2025-08-20 17:39:42,469 - api_client - WARNING - Token missing required fields: dict_keys(['__typename', 'poolId', 'bondingCurve', 'coinBalance', 'coinType', 'createdAt', 'creatorAddress', 'metadata', 'quoteBalance', 'migrated', 'canMigrate', 'nsfw', 'lastTradeAt', 'publicKey', 'innerState', 'isProtected', 'coinMetadata', 'creatorData', 'marketData'])
+2025-08-20 17:39:42,470 - api_client - WARNING - Token missing required fields: dict_keys(['__typename', 'poolId', 'bondingCurve', 'coinBalance', 'coinType', 'createdAt', 'creatorAddress', 'metadata', 'quoteBalance', 'migrated', 'canMigrate', 'nsfw', 'lastTradeAt', 'publicKey', 'innerState', 'isProtected', 'coinMetadata', 'creatorData', 'marketData'])
+2025-08-20 17:39:42,471 - api_client - WARNING - Token missing required fields: dict_keys(['__typename', 'poolId', 'bondingCurve', 'coinBalance', 'coinType', 'createdAt', 'creatorAddress', 'metadata', 'quoteBalance', 'migrated', 'canMigrate', 'nsfw', 'lastTradeAt', 'publicKey', 'innerState', 'isProtected', 'coinMetadata', 'creatorData', 'marketData'])
+2025-08-20 17:39:42,471 - api_client - INFO - Successfully processed 0 tokens
+2025-08-20 17:39:43,163 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8475181976:AAF0JjRZvSW6TLdHQqGOs1po7v4vwJwKTKk/sendMessage "HTTP/1.1 400 Bad Request"
+2025-08-20 17:39:43,164 - telegram_bot - ERROR - Channel not found: 1002838480121
+2025-08-20 17:39:43,164 - __main__ - INFO - Starting automated scheduler...
+2025-08-20 17:39:43,164 - scheduler - INFO - Starting bot scheduler...
+2025-08-20 17:39:43,636 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8475181976:AAF0JjRZvSW6TLdHQqGOs1po7v4vwJwKTKk/sendMessage "HTTP/1.1 400 Bad Request"
+2025-08-20 17:39:43,637 - telegram_bot - ERROR - Channel not found: 1002838480121
+2025-08-20 17:39:43,637 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2025-08-20 17:39:43,637 - scheduler - INFO - Scheduled job added: trending_update_interval
+2025-08-20 17:39:43,637 - scheduler - INFO - Sending immediate update...
+2025-08-20 17:39:43,637 - telegram_bot - INFO - Fetching trending tokens data...
+2025-08-20 17:39:43,638 - api_client - INFO - Making API request to: https://steep-thunder-1d39.vapexmeli1.workers.dev/ (attempt 1)
+2025-08-20 17:39:43,831 - api_client - INFO - API request successful: 200
+2025-08-20 17:39:43,831 - api_client - WARNING - Token missing required fields: dict_keys(['__typename', 'poolId', 'bondingCurve', 'coinBalance', 'coinType', 'createdAt', 'creatorAddress', 'metadata', 'quoteBalance', 'migrated', 'canMigrate', 'nsfw', 'lastTradeAt', 'publicKey', 'innerState', 'isProtected', 'creatorData', 'marketData', 'coinMetadata'])
+2025-08-20 17:39:43,831 - api_client - WARNING - Token missing required fields: dict_keys(['__typename', 'poolId', 'bondingCurve', 'coinBalance', 'coinType', 'createdAt', 'creatorAddress', 'metadata', 'quoteBalance', 'migrated', 'canMigrate', 'nsfw', 'lastTradeAt', 'publicKey', 'innerState', 'isProtected', 'creatorData', 'marketData', 'coinMetadata'])
+2025-08-20 17:39:43,831 - api_client - WARNING - Token missing required fields: dict_keys(['__typename', 'poolId', 'bondingCurve', 'coinBalance', 'coinType', 'createdAt', 'creatorAddress', 'metadata', 'quoteBalance', 'migrated', 'canMigrate', 'nsfw', 'lastTradeAt', 'publicKey', 'innerState', 'isProtected', 'coinMetadata', 'creatorData', 'marketData'])
+2025-08-20 17:39:43,831 - api_client - WARNING - Token missing required fields: dict_keys(['__typename', 'poolId', 'bondingCurve', 'coinBalance', 'coinType', 'createdAt', 'creatorAddress', 'metadata', 'quoteBalance', 'migrated', 'canMigrate', 'nsfw', 'lastTradeAt', 'publicKey', 'innerState', 'isProtected', 'coinMetadata', 'creatorData', 'marketData'])
+2025-08-20 17:39:43,832 - api_client - WARNING - Token missing required fields: dict_keys(['__typename', 'poolId', 'bondingCurve', 'coinBalance', 'coinType', 'createdAt', 'creatorAddress', 'metadata', 'quoteBalance', 'migrated', 'canMigrate', 'nsfw', 'lastTradeAt', 'publicKey', 'innerState', 'isProtected', 'coinMetadata', 'creatorData', 'marketData'])
+2025-08-20 17:39:43,832 - api_client - WARNING - Token missing required fields: dict_keys(['__typename', 'poolId', 'bondingCurve', 'coinBalance', 'coinType', 'createdAt', 'creatorAddress', 'metadata', 'quoteBalance', 'migrated', 'canMigrate', 'nsfw', 'lastTradeAt', 'publicKey', 'innerState', 'isProtected', 'coinMetadata', 'creatorData', 'marketData'])
+2025-08-20 17:39:43,832 - api_client - WARNING - Token missing required fields: dict_keys(['__typename', 'poolId', 'bondingCurve', 'coinBalance', 'coinType', 'createdAt', 'creatorAddress', 'metadata', 'quoteBalance', 'migrated', 'canMigrate', 'nsfw', 'lastTradeAt', 'publicKey', 'innerState', 'isProtected', 'coinMetadata', 'creatorData', 'marketData'])
+2025-08-20 17:39:43,832 - api_client - WARNING - Token missing required fields: dict_keys(['__typename', 'poolId', 'bondingCurve', 'coinBalance', 'coinType', 'createdAt', 'creatorAddress', 'metadata', 'quoteBalance', 'migrated', 'canMigrate', 'nsfw', 'lastTradeAt', 'publicKey', 'innerState', 'isProtected', 'coinMetadata', 'creatorData', 'marketData'])
+2025-08-20 17:39:43,832 - api_client - WARNING - Token missing required fields: dict_keys(['__typename', 'poolId', 'bondingCurve', 'coinBalance', 'coinType', 'createdAt', 'creatorAddress', 'metadata', 'quoteBalance', 'migrated', 'canMigrate', 'nsfw', 'lastTradeAt', 'publicKey', 'innerState', 'isProtected', 'coinMetadata', 'creatorData', 'marketData'])
+2025-08-20 17:39:43,832 - api_client - WARNING - Token missing required fields: dict_keys(['__typename', 'poolId', 'bondingCurve', 'coinBalance', 'coinType', 'createdAt', 'creatorAddress', 'metadata', 'quoteBalance', 'migrated', 'canMigrate', 'nsfw', 'lastTradeAt', 'publicKey', 'innerState', 'isProtected', 'coinMetadata', 'creatorData', 'marketData'])
+2025-08-20 17:39:43,832 - api_client - WARNING - Token missing required fields: dict_keys(['__typename', 'poolId', 'bondingCurve', 'coinBalance', 'coinType', 'createdAt', 'creatorAddress', 'metadata', 'quoteBalance', 'migrated', 'canMigrate', 'nsfw', 'lastTradeAt', 'publicKey', 'innerState', 'isProtected', 'coinMetadata', 'creatorData', 'marketData'])
+2025-08-20 17:39:43,832 - api_client - WARNING - Token missing required fields: dict_keys(['__typename', 'poolId', 'bondingCurve', 'coinBalance', 'coinType', 'createdAt', 'creatorAddress', 'metadata', 'quoteBalance', 'migrated', 'canMigrate', 'nsfw', 'lastTradeAt', 'publicKey', 'innerState', 'isProtected', 'coinMetadata', 'creatorData', 'marketData'])
+2025-08-20 17:39:43,832 - api_client - WARNING - Token missing required fields: dict_keys(['__typename', 'poolId', 'bondingCurve', 'coinBalance', 'coinType', 'createdAt', 'creatorAddress', 'metadata', 'quoteBalance', 'migrated', 'canMigrate', 'nsfw', 'lastTradeAt', 'publicKey', 'innerState', 'isProtected', 'coinMetadata', 'creatorData', 'marketData'])
+2025-08-20 17:39:43,832 - api_client - WARNING - Token missing required fields: dict_keys(['__typename', 'poolId', 'bondingCurve', 'coinBalance', 'coinType', 'createdAt', 'creatorAddress', 'metadata', 'quoteBalance', 'migrated', 'canMigrate', 'nsfw', 'lastTradeAt', 'publicKey', 'innerState', 'isProtected', 'coinMetadata', 'creatorData', 'marketData'])
+2025-08-20 17:39:43,833 - api_client - WARNING - Token missing required fields: dict_keys(['__typename', 'poolId', 'bondingCurve', 'coinBalance', 'coinType', 'createdAt', 'creatorAddress', 'metadata', 'quoteBalance', 'migrated', 'canMigrate', 'nsfw', 'lastTradeAt', 'publicKey', 'innerState', 'isProtected', 'coinMetadata', 'creatorData', 'marketData'])
+2025-08-20 17:39:43,833 - api_client - WARNING - Token missing required fields: dict_keys(['__typename', 'poolId', 'bondingCurve', 'coinBalance', 'coinType', 'createdAt', 'creatorAddress', 'metadata', 'quoteBalance', 'migrated', 'canMigrate', 'nsfw', 'lastTradeAt', 'publicKey', 'innerState', 'isProtected', 'coinMetadata', 'creatorData', 'marketData'])
+2025-08-20 17:39:43,833 - api_client - WARNING - Token missing required fields: dict_keys(['__typename', 'poolId', 'bondingCurve', 'coinBalance', 'coinType', 'createdAt', 'creatorAddress', 'metadata', 'quoteBalance', 'migrated', 'canMigrate', 'nsfw', 'lastTradeAt', 'publicKey', 'innerState', 'isProtected', 'coinMetadata', 'creatorData', 'marketData'])
+2025-08-20 17:39:43,833 - api_client - WARNING - Token missing required fields: dict_keys(['__typename', 'poolId', 'bondingCurve', 'coinBalance', 'coinType', 'createdAt', 'creatorAddress', 'metadata', 'quoteBalance', 'migrated', 'canMigrate', 'nsfw', 'lastTradeAt', 'publicKey', 'innerState', 'isProtected', 'coinMetadata', 'creatorData', 'marketData'])
+2025-08-20 17:39:43,833 - api_client - WARNING - Token missing required fields: dict_keys(['__typename', 'poolId', 'bondingCurve', 'coinBalance', 'coinType', 'createdAt', 'creatorAddress', 'metadata', 'quoteBalance', 'migrated', 'canMigrate', 'nsfw', 'lastTradeAt', 'publicKey', 'innerState', 'isProtected', 'coinMetadata', 'creatorData', 'marketData'])
+2025-08-20 17:39:43,833 - api_client - WARNING - Token missing required fields: dict_keys(['__typename', 'poolId', 'bondingCurve', 'coinBalance', 'coinType', 'createdAt', 'creatorAddress', 'metadata', 'quoteBalance', 'migrated', 'canMigrate', 'nsfw', 'lastTradeAt', 'publicKey', 'innerState', 'isProtected', 'coinMetadata', 'creatorData', 'marketData'])
+2025-08-20 17:39:43,833 - api_client - INFO - Successfully processed 0 tokens
+2025-08-20 17:39:44,306 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8475181976:AAF0JjRZvSW6TLdHQqGOs1po7v4vwJwKTKk/sendMessage "HTTP/1.1 400 Bad Request"
+2025-08-20 17:39:44,307 - telegram_bot - ERROR - Channel not found: 1002838480121
+2025-08-20 17:39:44,308 - apscheduler.scheduler - INFO - Added job "Trending Tokens Update" to job store "default"
+2025-08-20 17:39:44,308 - apscheduler.scheduler - INFO - Scheduler started
+2025-08-20 17:39:44,308 - scheduler - INFO - Scheduler started successfully
+2025-08-20 17:39:44,308 - scheduler - INFO - Next update scheduled for: 2025-08-20 23:39:43 UTC
+2025-08-20 17:40:33,164 - __main__ - INFO - Starting Blast.fun Trending Tokens Bot...
+2025-08-20 17:40:33,164 - __main__ - INFO - Target channel: 1002838480121
+2025-08-20 17:40:33,164 - __main__ - INFO - Posting interval: 6 hours
+2025-08-20 17:40:33,233 - __main__ - INFO - Testing API connection...
+2025-08-20 17:40:33,233 - api_client - INFO - Making API request to: https://steep-thunder-1d39.vapexmeli1.workers.dev/ (attempt 1)
+2025-08-20 17:40:33,806 - api_client - INFO - API request successful: 200
+2025-08-20 17:40:33,807 - api_client - INFO - Successfully processed 20 tokens
+2025-08-20 17:40:33,808 - __main__ - INFO - API connection successful. Found 20 tokens
+2025-08-20 17:40:33,808 - __main__ - INFO - Sending initial test message...
+2025-08-20 17:40:33,808 - telegram_bot - INFO - Fetching trending tokens data...
+2025-08-20 17:40:33,808 - api_client - INFO - Making API request to: https://steep-thunder-1d39.vapexmeli1.workers.dev/ (attempt 1)
+2025-08-20 17:40:34,013 - api_client - INFO - API request successful: 200
+2025-08-20 17:40:34,013 - api_client - INFO - Successfully processed 20 tokens
+2025-08-20 17:40:34,716 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8475181976:AAF0JjRZvSW6TLdHQqGOs1po7v4vwJwKTKk/sendMessage "HTTP/1.1 400 Bad Request"
+2025-08-20 17:40:34,717 - telegram_bot - ERROR - Channel not found: 1002838480121
+2025-08-20 17:40:34,717 - __main__ - INFO - Starting automated scheduler...
+2025-08-20 17:40:34,718 - scheduler - INFO - Starting bot scheduler...
+2025-08-20 17:40:35,198 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8475181976:AAF0JjRZvSW6TLdHQqGOs1po7v4vwJwKTKk/sendMessage "HTTP/1.1 400 Bad Request"
+2025-08-20 17:40:35,198 - telegram_bot - ERROR - Channel not found: 1002838480121
+2025-08-20 17:40:35,199 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2025-08-20 17:40:35,199 - scheduler - INFO - Scheduled job added: trending_update_interval
+2025-08-20 17:40:35,199 - scheduler - INFO - Sending immediate update...
+2025-08-20 17:40:35,199 - telegram_bot - INFO - Fetching trending tokens data...
+2025-08-20 17:40:35,199 - api_client - INFO - Making API request to: https://steep-thunder-1d39.vapexmeli1.workers.dev/ (attempt 1)
+2025-08-20 17:40:35,391 - api_client - INFO - API request successful: 200
+2025-08-20 17:40:35,391 - api_client - INFO - Successfully processed 20 tokens
+2025-08-20 17:40:35,856 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8475181976:AAF0JjRZvSW6TLdHQqGOs1po7v4vwJwKTKk/sendMessage "HTTP/1.1 400 Bad Request"
+2025-08-20 17:40:35,857 - telegram_bot - ERROR - Channel not found: 1002838480121
+2025-08-20 17:40:35,858 - apscheduler.scheduler - INFO - Added job "Trending Tokens Update" to job store "default"
+2025-08-20 17:40:35,858 - apscheduler.scheduler - INFO - Scheduler started
+2025-08-20 17:40:35,858 - scheduler - INFO - Scheduler started successfully
+2025-08-20 17:40:35,858 - scheduler - INFO - Next update scheduled for: 2025-08-20 23:40:35 UTC
+2025-08-20 17:42:26,497 - __main__ - INFO - Starting Blast.fun Trending Tokens Bot...
+2025-08-20 17:42:26,498 - __main__ - INFO - Target channel: 1002838480121
+2025-08-20 17:42:26,498 - __main__ - INFO - Posting interval: 6 hours
+2025-08-20 17:42:26,577 - __main__ - INFO - Testing API connection...
+2025-08-20 17:42:26,581 - api_client - INFO - Making API request to: https://steep-thunder-1d39.vapexmeli1.workers.dev/ (attempt 1)
+2025-08-20 17:42:26,846 - __main__ - INFO - Starting Blast.fun Trending Tokens Bot...
+2025-08-20 17:42:26,846 - __main__ - INFO - Target channel: 1002838480121
+2025-08-20 17:42:26,847 - __main__ - INFO - Posting interval: 6 hours
+2025-08-20 17:42:26,922 - __main__ - INFO - Testing API connection...
+2025-08-20 17:42:26,923 - api_client - INFO - Making API request to: https://steep-thunder-1d39.vapexmeli1.workers.dev/ (attempt 1)
+2025-08-20 17:42:27,259 - api_client - INFO - API request successful: 200
+2025-08-20 17:42:27,260 - api_client - INFO - Successfully processed 20 tokens
+2025-08-20 17:42:27,260 - __main__ - INFO - API connection successful. Found 20 tokens
+2025-08-20 17:42:27,260 - __main__ - INFO - Sending initial test message...
+2025-08-20 17:42:27,260 - telegram_bot - INFO - Fetching trending tokens data...
+2025-08-20 17:42:27,260 - api_client - INFO - Making API request to: https://steep-thunder-1d39.vapexmeli1.workers.dev/ (attempt 1)
+2025-08-20 17:42:27,502 - api_client - INFO - API request successful: 200
+2025-08-20 17:42:27,503 - api_client - INFO - Successfully processed 20 tokens
+2025-08-20 17:42:27,650 - api_client - INFO - API request successful: 200
+2025-08-20 17:42:27,652 - api_client - INFO - Successfully processed 20 tokens
+2025-08-20 17:42:27,654 - __main__ - INFO - API connection successful. Found 20 tokens
+2025-08-20 17:42:27,654 - __main__ - INFO - Sending initial test message...
+2025-08-20 17:42:27,655 - telegram_bot - INFO - Fetching trending tokens data...
+2025-08-20 17:42:27,655 - api_client - INFO - Making API request to: https://steep-thunder-1d39.vapexmeli1.workers.dev/ (attempt 1)
+2025-08-20 17:42:27,891 - api_client - INFO - API request successful: 200
+2025-08-20 17:42:27,892 - api_client - INFO - Successfully processed 20 tokens
+2025-08-20 17:42:28,186 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8475181976:AAF0JjRZvSW6TLdHQqGOs1po7v4vwJwKTKk/sendMessage "HTTP/1.1 400 Bad Request"
+2025-08-20 17:42:28,187 - telegram_bot - ERROR - Channel not found: 1002838480121
+2025-08-20 17:42:28,187 - __main__ - INFO - Starting automated scheduler...
+2025-08-20 17:42:28,188 - scheduler - INFO - Starting bot scheduler...
+2025-08-20 17:42:28,577 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8475181976:AAF0JjRZvSW6TLdHQqGOs1po7v4vwJwKTKk/sendMessage "HTTP/1.1 400 Bad Request"
+2025-08-20 17:42:28,578 - telegram_bot - ERROR - Channel not found: 1002838480121
+2025-08-20 17:42:28,578 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2025-08-20 17:42:28,578 - scheduler - INFO - Scheduled job added: trending_update_interval
+2025-08-20 17:42:28,578 - scheduler - INFO - Sending immediate update...
+2025-08-20 17:42:28,578 - telegram_bot - INFO - Fetching trending tokens data...
+2025-08-20 17:42:28,578 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8475181976:AAF0JjRZvSW6TLdHQqGOs1po7v4vwJwKTKk/sendMessage "HTTP/1.1 400 Bad Request"
+2025-08-20 17:42:28,578 - api_client - INFO - Making API request to: https://steep-thunder-1d39.vapexmeli1.workers.dev/ (attempt 1)
+2025-08-20 17:42:28,579 - telegram_bot - ERROR - Channel not found: 1002838480121
+2025-08-20 17:42:28,579 - __main__ - INFO - Starting automated scheduler...
+2025-08-20 17:42:28,580 - scheduler - INFO - Starting bot scheduler...
+2025-08-20 17:42:28,826 - api_client - INFO - API request successful: 200
+2025-08-20 17:42:28,827 - api_client - INFO - Successfully processed 20 tokens
+2025-08-20 17:42:29,044 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8475181976:AAF0JjRZvSW6TLdHQqGOs1po7v4vwJwKTKk/sendMessage "HTTP/1.1 400 Bad Request"
+2025-08-20 17:42:29,045 - telegram_bot - ERROR - Channel not found: 1002838480121
+2025-08-20 17:42:29,045 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2025-08-20 17:42:29,045 - scheduler - INFO - Scheduled job added: trending_update_interval
+2025-08-20 17:42:29,045 - scheduler - INFO - Sending immediate update...
+2025-08-20 17:42:29,045 - telegram_bot - INFO - Fetching trending tokens data...
+2025-08-20 17:42:29,045 - api_client - INFO - Making API request to: https://steep-thunder-1d39.vapexmeli1.workers.dev/ (attempt 1)
+2025-08-20 17:42:29,251 - api_client - INFO - API request successful: 200
+2025-08-20 17:42:29,251 - api_client - INFO - Successfully processed 20 tokens
+2025-08-20 17:42:29,287 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8475181976:AAF0JjRZvSW6TLdHQqGOs1po7v4vwJwKTKk/sendMessage "HTTP/1.1 400 Bad Request"
+2025-08-20 17:42:29,288 - telegram_bot - ERROR - Channel not found: 1002838480121
+2025-08-20 17:42:29,288 - apscheduler.scheduler - INFO - Added job "Trending Tokens Update" to job store "default"
+2025-08-20 17:42:29,289 - apscheduler.scheduler - INFO - Scheduler started
+2025-08-20 17:42:29,289 - scheduler - INFO - Scheduler started successfully
+2025-08-20 17:42:29,289 - scheduler - INFO - Next update scheduled for: 2025-08-20 23:42:28 UTC
+2025-08-20 17:42:29,809 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8475181976:AAF0JjRZvSW6TLdHQqGOs1po7v4vwJwKTKk/sendMessage "HTTP/1.1 400 Bad Request"
+2025-08-20 17:42:29,810 - telegram_bot - ERROR - Channel not found: 1002838480121
+2025-08-20 17:42:29,810 - apscheduler.scheduler - INFO - Added job "Trending Tokens Update" to job store "default"
+2025-08-20 17:42:29,811 - apscheduler.scheduler - INFO - Scheduler started
+2025-08-20 17:42:29,811 - scheduler - INFO - Scheduler started successfully
+2025-08-20 17:42:29,811 - scheduler - INFO - Next update scheduled for: 2025-08-20 23:42:29 UTC
+2025-08-20 17:45:54,080 - __main__ - INFO - Starting Blast.fun Trending Tokens Bot...
+2025-08-20 17:45:54,080 - __main__ - INFO - Target channel: 1002838480121
+2025-08-20 17:45:54,080 - __main__ - INFO - Posting interval: 6 hours
+2025-08-20 17:45:54,151 - __main__ - INFO - Testing API connection...
+2025-08-20 17:45:54,153 - api_client - INFO - Making API request to: https://steep-thunder-1d39.vapexmeli1.workers.dev/ (attempt 1)
+2025-08-20 17:45:54,305 - __main__ - INFO - Starting Blast.fun Trending Tokens Bot...
+2025-08-20 17:45:54,305 - __main__ - INFO - Target channel: 1002838480121
+2025-08-20 17:45:54,306 - __main__ - INFO - Posting interval: 6 hours
+2025-08-20 17:45:54,389 - __main__ - INFO - Testing API connection...
+2025-08-20 17:45:54,389 - api_client - INFO - Making API request to: https://steep-thunder-1d39.vapexmeli1.workers.dev/ (attempt 1)
+2025-08-20 17:45:54,975 - api_client - INFO - API request successful: 200
+2025-08-20 17:45:54,976 - api_client - INFO - Successfully processed 20 tokens
+2025-08-20 17:45:54,976 - __main__ - INFO - API connection successful. Found 20 tokens
+2025-08-20 17:45:54,976 - __main__ - INFO - Sending initial test message...
+2025-08-20 17:45:54,976 - telegram_bot - INFO - Fetching trending tokens data...
+2025-08-20 17:45:54,976 - api_client - INFO - Making API request to: https://steep-thunder-1d39.vapexmeli1.workers.dev/ (attempt 1)
+2025-08-20 17:45:55,177 - api_client - INFO - API request successful: 200
+2025-08-20 17:45:55,177 - api_client - INFO - Successfully processed 20 tokens
+2025-08-20 17:45:55,650 - api_client - INFO - API request successful: 200
+2025-08-20 17:45:55,651 - api_client - INFO - Successfully processed 20 tokens
+2025-08-20 17:45:55,651 - __main__ - INFO - API connection successful. Found 20 tokens
+2025-08-20 17:45:55,651 - __main__ - INFO - Sending initial test message...
+2025-08-20 17:45:55,651 - telegram_bot - INFO - Fetching trending tokens data...
+2025-08-20 17:45:55,651 - api_client - INFO - Making API request to: https://steep-thunder-1d39.vapexmeli1.workers.dev/ (attempt 1)
+2025-08-20 17:45:55,772 - api_client - INFO - API request successful: 200
+2025-08-20 17:45:55,773 - api_client - INFO - Successfully processed 20 tokens
+2025-08-20 17:45:55,859 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8475181976:AAF0JjRZvSW6TLdHQqGOs1po7v4vwJwKTKk/sendMessage "HTTP/1.1 400 Bad Request"
+2025-08-20 17:45:55,860 - telegram_bot - ERROR - Channel not found: 1002838480121
+2025-08-20 17:45:55,860 - __main__ - INFO - Starting automated scheduler...
+2025-08-20 17:45:55,860 - scheduler - INFO - Starting bot scheduler...
+2025-08-20 17:45:56,327 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8475181976:AAF0JjRZvSW6TLdHQqGOs1po7v4vwJwKTKk/sendMessage "HTTP/1.1 400 Bad Request"
+2025-08-20 17:45:56,328 - telegram_bot - ERROR - Channel not found: 1002838480121
+2025-08-20 17:45:56,328 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2025-08-20 17:45:56,328 - scheduler - INFO - Scheduled job added: trending_update_interval
+2025-08-20 17:45:56,328 - scheduler - INFO - Sending immediate update...
+2025-08-20 17:45:56,328 - telegram_bot - INFO - Fetching trending tokens data...
+2025-08-20 17:45:56,328 - api_client - INFO - Making API request to: https://steep-thunder-1d39.vapexmeli1.workers.dev/ (attempt 1)
+2025-08-20 17:45:56,446 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8475181976:AAF0JjRZvSW6TLdHQqGOs1po7v4vwJwKTKk/sendMessage "HTTP/1.1 400 Bad Request"
+2025-08-20 17:45:56,447 - telegram_bot - ERROR - Channel not found: 1002838480121
+2025-08-20 17:45:56,447 - __main__ - INFO - Starting automated scheduler...
+2025-08-20 17:45:56,448 - scheduler - INFO - Starting bot scheduler...
+2025-08-20 17:45:56,523 - api_client - INFO - API request successful: 200
+2025-08-20 17:45:56,523 - api_client - INFO - Successfully processed 20 tokens
+2025-08-20 17:45:56,936 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8475181976:AAF0JjRZvSW6TLdHQqGOs1po7v4vwJwKTKk/sendMessage "HTTP/1.1 400 Bad Request"
+2025-08-20 17:45:56,937 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8475181976:AAF0JjRZvSW6TLdHQqGOs1po7v4vwJwKTKk/sendMessage "HTTP/1.1 400 Bad Request"
+2025-08-20 17:45:56,937 - telegram_bot - ERROR - Channel not found: 1002838480121
+2025-08-20 17:45:56,938 - telegram_bot - ERROR - Channel not found: 1002838480121
+2025-08-20 17:45:56,938 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2025-08-20 17:45:56,938 - scheduler - INFO - Scheduled job added: trending_update_interval
+2025-08-20 17:45:56,938 - scheduler - INFO - Sending immediate update...
+2025-08-20 17:45:56,938 - telegram_bot - INFO - Fetching trending tokens data...
+2025-08-20 17:45:56,938 - api_client - INFO - Making API request to: https://steep-thunder-1d39.vapexmeli1.workers.dev/ (attempt 1)
+2025-08-20 17:45:56,938 - apscheduler.scheduler - INFO - Added job "Trending Tokens Update" to job store "default"
+2025-08-20 17:45:56,939 - apscheduler.scheduler - INFO - Scheduler started
+2025-08-20 17:45:56,939 - scheduler - INFO - Scheduler started successfully
+2025-08-20 17:45:56,939 - scheduler - INFO - Next update scheduled for: 2025-08-20 23:45:56 UTC
+2025-08-20 17:45:57,059 - api_client - INFO - API request successful: 200
+2025-08-20 17:45:57,059 - api_client - INFO - Successfully processed 20 tokens
+2025-08-20 17:45:57,663 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8475181976:AAF0JjRZvSW6TLdHQqGOs1po7v4vwJwKTKk/sendMessage "HTTP/1.1 400 Bad Request"
+2025-08-20 17:45:57,664 - telegram_bot - ERROR - Channel not found: 1002838480121
+2025-08-20 17:45:57,665 - apscheduler.scheduler - INFO - Added job "Trending Tokens Update" to job store "default"
+2025-08-20 17:45:57,665 - apscheduler.scheduler - INFO - Scheduler started
+2025-08-20 17:45:57,665 - scheduler - INFO - Scheduler started successfully
+2025-08-20 17:45:57,665 - scheduler - INFO - Next update scheduled for: 2025-08-20 23:45:56 UTC
+2025-08-20 17:47:50,809 - __main__ - INFO - Starting Blast.fun Trending Tokens Bot...
+2025-08-20 17:47:50,809 - __main__ - INFO - Starting Blast.fun Trending Tokens Bot...
+2025-08-20 17:47:50,809 - __main__ - INFO - Target channel: 1002838480121
+2025-08-20 17:47:50,809 - __main__ - INFO - Target channel: 1002838480121
+2025-08-20 17:47:50,810 - __main__ - INFO - Posting interval: 6 hours
+2025-08-20 17:47:50,810 - __main__ - INFO - Posting interval: 6 hours
+2025-08-20 17:47:50,883 - __main__ - INFO - Testing API connection...
+2025-08-20 17:47:50,883 - __main__ - INFO - Testing API connection...
+2025-08-20 17:47:50,884 - api_client - INFO - Making API request to: https://steep-thunder-1d39.vapexmeli1.workers.dev/ (attempt 1)
+2025-08-20 17:47:50,884 - api_client - INFO - Making API request to: https://steep-thunder-1d39.vapexmeli1.workers.dev/ (attempt 1)
+2025-08-20 17:47:51,513 - api_client - INFO - API request successful: 200
+2025-08-20 17:47:51,514 - api_client - INFO - Successfully processed 20 tokens
+2025-08-20 17:47:51,514 - __main__ - INFO - API connection successful. Found 20 tokens
+2025-08-20 17:47:51,514 - __main__ - INFO - Sending initial test message...
+2025-08-20 17:47:51,514 - telegram_bot - INFO - Fetching trending tokens data...
+2025-08-20 17:47:51,514 - api_client - INFO - Making API request to: https://steep-thunder-1d39.vapexmeli1.workers.dev/ (attempt 1)
+2025-08-20 17:47:51,524 - api_client - INFO - API request successful: 200
+2025-08-20 17:47:51,524 - api_client - INFO - Successfully processed 20 tokens
+2025-08-20 17:47:51,524 - __main__ - INFO - API connection successful. Found 20 tokens
+2025-08-20 17:47:51,524 - __main__ - INFO - Sending initial test message...
+2025-08-20 17:47:51,524 - telegram_bot - INFO - Fetching trending tokens data...
+2025-08-20 17:47:51,524 - api_client - INFO - Making API request to: https://steep-thunder-1d39.vapexmeli1.workers.dev/ (attempt 1)
+2025-08-20 17:47:51,667 - api_client - INFO - API request successful: 200
+2025-08-20 17:47:51,667 - api_client - INFO - Successfully processed 20 tokens
+2025-08-20 17:47:51,789 - api_client - INFO - API request successful: 200
+2025-08-20 17:47:51,789 - api_client - INFO - Successfully processed 20 tokens
+2025-08-20 17:47:52,384 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8475181976:AAF0JjRZvSW6TLdHQqGOs1po7v4vwJwKTKk/sendMessage "HTTP/1.1 400 Bad Request"
+2025-08-20 17:47:52,384 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8475181976:AAF0JjRZvSW6TLdHQqGOs1po7v4vwJwKTKk/sendMessage "HTTP/1.1 400 Bad Request"
+2025-08-20 17:47:52,385 - telegram_bot - ERROR - Channel not found: 1002838480121
+2025-08-20 17:47:52,385 - telegram_bot - ERROR - Channel not found: 1002838480121
+2025-08-20 17:47:52,385 - __main__ - INFO - Starting automated scheduler...
+2025-08-20 17:47:52,386 - __main__ - INFO - Starting automated scheduler...
+2025-08-20 17:47:52,386 - scheduler - INFO - Starting bot scheduler...
+2025-08-20 17:47:52,386 - scheduler - INFO - Starting bot scheduler...
+2025-08-20 17:47:52,853 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8475181976:AAF0JjRZvSW6TLdHQqGOs1po7v4vwJwKTKk/sendMessage "HTTP/1.1 400 Bad Request"
+2025-08-20 17:47:52,853 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8475181976:AAF0JjRZvSW6TLdHQqGOs1po7v4vwJwKTKk/sendMessage "HTTP/1.1 400 Bad Request"
+2025-08-20 17:47:52,853 - telegram_bot - ERROR - Channel not found: 1002838480121
+2025-08-20 17:47:52,854 - telegram_bot - ERROR - Channel not found: 1002838480121
+2025-08-20 17:47:52,854 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2025-08-20 17:47:52,854 - scheduler - INFO - Scheduled job added: trending_update_interval
+2025-08-20 17:47:52,854 - scheduler - INFO - Sending immediate update...
+2025-08-20 17:47:52,854 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2025-08-20 17:47:52,854 - scheduler - INFO - Scheduled job added: trending_update_interval
+2025-08-20 17:47:52,854 - telegram_bot - INFO - Fetching trending tokens data...
+2025-08-20 17:47:52,854 - scheduler - INFO - Sending immediate update...
+2025-08-20 17:47:52,854 - api_client - INFO - Making API request to: https://steep-thunder-1d39.vapexmeli1.workers.dev/ (attempt 1)
+2025-08-20 17:47:52,854 - telegram_bot - INFO - Fetching trending tokens data...
+2025-08-20 17:47:52,854 - api_client - INFO - Making API request to: https://steep-thunder-1d39.vapexmeli1.workers.dev/ (attempt 1)
+2025-08-20 17:47:53,022 - api_client - INFO - API request successful: 200
+2025-08-20 17:47:53,022 - api_client - INFO - Successfully processed 20 tokens
+2025-08-20 17:47:53,071 - api_client - INFO - API request successful: 200
+2025-08-20 17:47:53,072 - api_client - INFO - Successfully processed 20 tokens
+2025-08-20 17:47:53,486 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8475181976:AAF0JjRZvSW6TLdHQqGOs1po7v4vwJwKTKk/sendMessage "HTTP/1.1 400 Bad Request"
+2025-08-20 17:47:53,487 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8475181976:AAF0JjRZvSW6TLdHQqGOs1po7v4vwJwKTKk/sendMessage "HTTP/1.1 400 Bad Request"
+2025-08-20 17:47:53,487 - telegram_bot - ERROR - Channel not found: 1002838480121
+2025-08-20 17:47:53,487 - telegram_bot - ERROR - Channel not found: 1002838480121
+2025-08-20 17:47:53,488 - apscheduler.scheduler - INFO - Added job "Trending Tokens Update" to job store "default"
+2025-08-20 17:47:53,489 - apscheduler.scheduler - INFO - Scheduler started
+2025-08-20 17:47:53,489 - scheduler - INFO - Scheduler started successfully
+2025-08-20 17:47:53,489 - apscheduler.scheduler - INFO - Added job "Trending Tokens Update" to job store "default"
+2025-08-20 17:47:53,489 - scheduler - INFO - Next update scheduled for: 2025-08-20 23:47:52 UTC
+2025-08-20 17:47:53,489 - apscheduler.scheduler - INFO - Scheduler started
+2025-08-20 17:47:53,489 - scheduler - INFO - Scheduler started successfully
+2025-08-20 17:47:53,489 - scheduler - INFO - Next update scheduled for: 2025-08-20 23:47:52 UTC
+2025-08-20 17:48:58,441 - __main__ - INFO - Starting Blast.fun Trending Tokens Bot...
+2025-08-20 17:48:58,441 - __main__ - INFO - Target channel: 1002838480121
+2025-08-20 17:48:58,441 - __main__ - INFO - Posting interval: 6 hours
+2025-08-20 17:48:58,496 - __main__ - INFO - Testing API connection...
+2025-08-20 17:48:58,497 - api_client - INFO - Making API request to: https://steep-thunder-1d39.vapexmeli1.workers.dev/ (attempt 1)
+2025-08-20 17:48:59,053 - api_client - INFO - API request successful: 200
+2025-08-20 17:48:59,053 - api_client - INFO - Successfully processed 20 tokens
+2025-08-20 17:48:59,053 - __main__ - INFO - API connection successful. Found 20 tokens
+2025-08-20 17:48:59,053 - __main__ - INFO - Sending initial test message...
+2025-08-20 17:48:59,054 - telegram_bot - INFO - Fetching trending tokens data...
+2025-08-20 17:48:59,054 - api_client - INFO - Making API request to: https://steep-thunder-1d39.vapexmeli1.workers.dev/ (attempt 1)
+2025-08-20 17:48:59,242 - api_client - INFO - API request successful: 200
+2025-08-20 17:48:59,242 - api_client - INFO - Successfully processed 20 tokens
+2025-08-20 17:48:59,924 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8475181976:AAF0JjRZvSW6TLdHQqGOs1po7v4vwJwKTKk/sendMessage "HTTP/1.1 400 Bad Request"
+2025-08-20 17:48:59,925 - telegram_bot - ERROR - Channel not found: 1002838480121
+2025-08-20 17:48:59,925 - __main__ - INFO - Starting automated scheduler...
+2025-08-20 17:48:59,926 - scheduler - INFO - Starting bot scheduler...
+2025-08-20 17:49:00,401 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8475181976:AAF0JjRZvSW6TLdHQqGOs1po7v4vwJwKTKk/sendMessage "HTTP/1.1 400 Bad Request"
+2025-08-20 17:49:00,402 - telegram_bot - ERROR - Channel not found: 1002838480121
+2025-08-20 17:49:00,403 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2025-08-20 17:49:00,403 - scheduler - INFO - Scheduled job added: trending_update_interval
+2025-08-20 17:49:00,403 - scheduler - INFO - Sending immediate update...
+2025-08-20 17:49:00,403 - telegram_bot - INFO - Fetching trending tokens data...
+2025-08-20 17:49:00,403 - api_client - INFO - Making API request to: https://steep-thunder-1d39.vapexmeli1.workers.dev/ (attempt 1)
+2025-08-20 17:49:00,582 - api_client - INFO - API request successful: 200
+2025-08-20 17:49:00,582 - api_client - INFO - Successfully processed 20 tokens
+2025-08-20 17:49:01,049 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8475181976:AAF0JjRZvSW6TLdHQqGOs1po7v4vwJwKTKk/sendMessage "HTTP/1.1 400 Bad Request"
+2025-08-20 17:49:01,049 - telegram_bot - ERROR - Channel not found: 1002838480121
+2025-08-20 17:49:01,050 - apscheduler.scheduler - INFO - Added job "Trending Tokens Update" to job store "default"
+2025-08-20 17:49:01,050 - apscheduler.scheduler - INFO - Scheduler started
+2025-08-20 17:49:01,051 - scheduler - INFO - Scheduler started successfully
+2025-08-20 17:49:01,051 - scheduler - INFO - Next update scheduled for: 2025-08-20 23:49:00 UTC
+2025-08-20 17:50:38,003 - __main__ - INFO - Starting Blast.fun Trending Tokens Bot...
+2025-08-20 17:50:38,004 - __main__ - INFO - Target channel: @blast_trendings
+2025-08-20 17:50:38,004 - __main__ - INFO - Posting interval: 6 hours
+2025-08-20 17:50:38,056 - __main__ - INFO - Testing API connection...
+2025-08-20 17:50:38,056 - api_client - INFO - Making API request to: https://steep-thunder-1d39.vapexmeli1.workers.dev/ (attempt 1)
+2025-08-20 17:50:38,721 - api_client - INFO - API request successful: 200
+2025-08-20 17:50:38,722 - api_client - INFO - Successfully processed 20 tokens
+2025-08-20 17:50:38,722 - __main__ - INFO - API connection successful. Found 20 tokens
+2025-08-20 17:50:38,722 - __main__ - INFO - Sending initial test message...
+2025-08-20 17:50:38,722 - telegram_bot - INFO - Fetching trending tokens data...
+2025-08-20 17:50:38,722 - api_client - INFO - Making API request to: https://steep-thunder-1d39.vapexmeli1.workers.dev/ (attempt 1)
+2025-08-20 17:50:38,987 - api_client - INFO - API request successful: 200
+2025-08-20 17:50:38,987 - api_client - INFO - Successfully processed 20 tokens
+2025-08-20 17:50:39,486 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8475181976:AAF0JjRZvSW6TLdHQqGOs1po7v4vwJwKTKk/sendMessage "HTTP/1.1 200 OK"
+2025-08-20 17:50:39,488 - telegram_bot - INFO - Message sent successfully to @blast_trendings
+2025-08-20 17:50:39,488 - telegram_bot - INFO - Successfully sent update with 5 tokens
+2025-08-20 17:50:39,488 - __main__ - INFO - Starting automated scheduler...
+2025-08-20 17:50:39,489 - scheduler - INFO - Starting bot scheduler...
+2025-08-20 17:50:39,794 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8475181976:AAF0JjRZvSW6TLdHQqGOs1po7v4vwJwKTKk/sendMessage "HTTP/1.1 200 OK"
+2025-08-20 17:50:39,795 - telegram_bot - INFO - Message sent successfully to @blast_trendings
+2025-08-20 17:50:39,795 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2025-08-20 17:50:39,795 - scheduler - INFO - Scheduled job added: trending_update_interval
+2025-08-20 17:50:39,796 - scheduler - INFO - Sending immediate update...
+2025-08-20 17:50:39,796 - telegram_bot - INFO - Fetching trending tokens data...
+2025-08-20 17:50:39,796 - api_client - INFO - Making API request to: https://steep-thunder-1d39.vapexmeli1.workers.dev/ (attempt 1)
+2025-08-20 17:50:40,073 - api_client - INFO - API request successful: 200
+2025-08-20 17:50:40,074 - api_client - INFO - Successfully processed 20 tokens
+2025-08-20 17:50:40,345 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8475181976:AAF0JjRZvSW6TLdHQqGOs1po7v4vwJwKTKk/sendMessage "HTTP/1.1 200 OK"
+2025-08-20 17:50:40,346 - telegram_bot - INFO - Message sent successfully to @blast_trendings
+2025-08-20 17:50:40,346 - telegram_bot - INFO - Successfully sent update with 5 tokens
+2025-08-20 17:50:40,347 - apscheduler.scheduler - INFO - Added job "Trending Tokens Update" to job store "default"
+2025-08-20 17:50:40,347 - apscheduler.scheduler - INFO - Scheduler started
+2025-08-20 17:50:40,347 - scheduler - INFO - Scheduler started successfully
+2025-08-20 17:50:40,347 - scheduler - INFO - Next update scheduled for: 2025-08-20 23:50:39 UTC
+2025-08-20 17:54:34,539 - __main__ - INFO - Starting Blast.fun Trending Tokens Bot...
+2025-08-20 17:54:34,540 - __main__ - INFO - Target channel: @blast_trendings
+2025-08-20 17:54:34,540 - __main__ - INFO - Posting interval: 6 hours
+2025-08-20 17:54:34,605 - __main__ - INFO - Testing API connection...
+2025-08-20 17:54:34,605 - api_client - INFO - Fetching graduating tokens...
+2025-08-20 17:54:34,605 - api_client - INFO - Making API request to: https://steep-thunder-1d39.vapexmeli1.workers.dev/?category=graduating&sortField=bondingCurve&sortDirection=DESC&pageSize=3 (attempt 1)
+2025-08-20 17:54:35,679 - api_client - INFO - API request successful: 200
+2025-08-20 17:54:35,679 - api_client - INFO - Found 2 graduating tokens
+2025-08-20 17:54:35,680 - api_client - INFO - Fetching graduated tokens...
+2025-08-20 17:54:35,680 - api_client - INFO - Making API request to: https://steep-thunder-1d39.vapexmeli1.workers.dev/?category=graduated&sortField=lastTradeAt&sortDirection=DESC&pageSize=2 (attempt 1)
+2025-08-20 17:54:36,778 - api_client - INFO - API request successful: 200
+2025-08-20 17:54:36,778 - api_client - INFO - Found 2 graduated tokens
+2025-08-20 17:54:36,779 - api_client - INFO - Successfully processed 4 unique tokens
+2025-08-20 17:54:36,779 - __main__ - INFO - API connection successful. Found 4 tokens
+2025-08-20 17:54:36,779 - __main__ - INFO - Sending initial test message...
+2025-08-20 17:54:36,779 - telegram_bot - INFO - Fetching trending tokens data...
+2025-08-20 17:54:36,779 - api_client - INFO - Fetching graduating tokens...
+2025-08-20 17:54:36,779 - api_client - INFO - Making API request to: https://steep-thunder-1d39.vapexmeli1.workers.dev/?category=graduating&sortField=bondingCurve&sortDirection=DESC&pageSize=3 (attempt 1)
+2025-08-20 17:54:36,930 - api_client - INFO - API request successful: 200
+2025-08-20 17:54:36,930 - api_client - INFO - Found 2 graduating tokens
+2025-08-20 17:54:36,930 - api_client - INFO - Fetching graduated tokens...
+2025-08-20 17:54:36,930 - api_client - INFO - Making API request to: https://steep-thunder-1d39.vapexmeli1.workers.dev/?category=graduated&sortField=lastTradeAt&sortDirection=DESC&pageSize=2 (attempt 1)
+2025-08-20 17:54:37,125 - api_client - INFO - API request successful: 200
+2025-08-20 17:54:37,125 - api_client - INFO - Found 2 graduated tokens
+2025-08-20 17:54:37,126 - api_client - INFO - Successfully processed 4 unique tokens
+2025-08-20 17:54:37,609 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8475181976:AAF0JjRZvSW6TLdHQqGOs1po7v4vwJwKTKk/sendMessage "HTTP/1.1 200 OK"
+2025-08-20 17:54:37,610 - telegram_bot - INFO - Message sent successfully to @blast_trendings
+2025-08-20 17:54:37,610 - telegram_bot - INFO - Successfully sent update with 4 tokens
+2025-08-20 17:54:37,610 - __main__ - INFO - Starting automated scheduler...
+2025-08-20 17:54:37,611 - scheduler - INFO - Starting bot scheduler...
+2025-08-20 17:54:37,875 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8475181976:AAF0JjRZvSW6TLdHQqGOs1po7v4vwJwKTKk/sendMessage "HTTP/1.1 200 OK"
+2025-08-20 17:54:37,876 - telegram_bot - INFO - Message sent successfully to @blast_trendings
+2025-08-20 17:54:37,876 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2025-08-20 17:54:37,876 - scheduler - INFO - Scheduled job added: trending_update_interval
+2025-08-20 17:54:37,876 - scheduler - INFO - Sending immediate update...
+2025-08-20 17:54:37,876 - telegram_bot - INFO - Fetching trending tokens data...
+2025-08-20 17:54:37,877 - api_client - INFO - Fetching graduating tokens...
+2025-08-20 17:54:37,877 - api_client - INFO - Making API request to: https://steep-thunder-1d39.vapexmeli1.workers.dev/?category=graduating&sortField=bondingCurve&sortDirection=DESC&pageSize=3 (attempt 1)
+2025-08-20 17:54:38,042 - api_client - INFO - API request successful: 200
+2025-08-20 17:54:38,042 - api_client - INFO - Found 2 graduating tokens
+2025-08-20 17:54:38,042 - api_client - INFO - Fetching graduated tokens...
+2025-08-20 17:54:38,042 - api_client - INFO - Making API request to: https://steep-thunder-1d39.vapexmeli1.workers.dev/?category=graduated&sortField=lastTradeAt&sortDirection=DESC&pageSize=2 (attempt 1)
+2025-08-20 17:54:38,207 - api_client - INFO - API request successful: 200
+2025-08-20 17:54:38,207 - api_client - INFO - Found 2 graduated tokens
+2025-08-20 17:54:38,207 - api_client - INFO - Successfully processed 4 unique tokens
+2025-08-20 17:54:38,477 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8475181976:AAF0JjRZvSW6TLdHQqGOs1po7v4vwJwKTKk/sendMessage "HTTP/1.1 200 OK"
+2025-08-20 17:54:38,478 - telegram_bot - INFO - Message sent successfully to @blast_trendings
+2025-08-20 17:54:38,478 - telegram_bot - INFO - Successfully sent update with 4 tokens
+2025-08-20 17:54:38,479 - apscheduler.scheduler - INFO - Added job "Trending Tokens Update" to job store "default"
+2025-08-20 17:54:38,479 - apscheduler.scheduler - INFO - Scheduler started
+2025-08-20 17:54:38,479 - scheduler - INFO - Scheduler started successfully
+2025-08-20 17:54:38,479 - scheduler - INFO - Next update scheduled for: 2025-08-20 23:54:37 UTC
+2025-08-20 18:06:23,194 - __main__ - INFO - Starting Blast.fun Trending Tokens Bot...
+2025-08-20 18:06:23,194 - __main__ - INFO - Target channel: @blast_trendings
+2025-08-20 18:06:23,194 - __main__ - INFO - Posting interval: 6 hours
+2025-08-20 18:06:23,277 - __main__ - INFO - Testing API connection...
+2025-08-20 18:06:23,279 - api_client - INFO - Fetching graduating tokens...
+2025-08-20 18:06:23,285 - api_client - INFO - Making API request to: https://steep-thunder-1d39.vapexmeli1.workers.dev/?category=graduating&sortField=bondingCurve&sortDirection=DESC&pageSize=3 (attempt 1)
+2025-08-20 18:06:23,706 - api_client - INFO - API request successful: 200
+2025-08-20 18:06:23,712 - api_client - INFO - Found 2 graduating tokens
+2025-08-20 18:06:23,712 - api_client - INFO - Fetching graduated tokens...
+2025-08-20 18:06:23,712 - api_client - INFO - Making API request to: https://steep-thunder-1d39.vapexmeli1.workers.dev/?category=graduated&sortField=lastTradeAt&sortDirection=DESC&pageSize=2 (attempt 1)
+2025-08-20 18:06:23,844 - api_client - INFO - API request successful: 200
+2025-08-20 18:06:23,845 - api_client - INFO - Found 2 graduated tokens
+2025-08-20 18:06:23,845 - api_client - INFO - Successfully processed 4 unique tokens
+2025-08-20 18:06:23,845 - __main__ - INFO - API connection successful. Found 4 tokens
+2025-08-20 18:06:23,845 - __main__ - INFO - Sending initial test message...
+2025-08-20 18:06:23,845 - telegram_bot - INFO - Fetching trending tokens data...
+2025-08-20 18:06:23,845 - api_client - INFO - Fetching graduating tokens...
+2025-08-20 18:06:23,845 - api_client - INFO - Making API request to: https://steep-thunder-1d39.vapexmeli1.workers.dev/?category=graduating&sortField=bondingCurve&sortDirection=DESC&pageSize=3 (attempt 1)
+2025-08-20 18:06:24,003 - api_client - INFO - API request successful: 200
+2025-08-20 18:06:24,003 - api_client - INFO - Found 2 graduating tokens
+2025-08-20 18:06:24,003 - api_client - INFO - Fetching graduated tokens...
+2025-08-20 18:06:24,003 - api_client - INFO - Making API request to: https://steep-thunder-1d39.vapexmeli1.workers.dev/?category=graduated&sortField=lastTradeAt&sortDirection=DESC&pageSize=2 (attempt 1)
+2025-08-20 18:06:24,156 - api_client - INFO - API request successful: 200
+2025-08-20 18:06:24,157 - api_client - INFO - Found 2 graduated tokens
+2025-08-20 18:06:24,157 - api_client - INFO - Successfully processed 4 unique tokens
+2025-08-20 18:06:24,642 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8475181976:AAF0JjRZvSW6TLdHQqGOs1po7v4vwJwKTKk/sendMessage "HTTP/1.1 200 OK"
+2025-08-20 18:06:24,643 - telegram_bot - INFO - Message sent successfully to @blast_trendings
+2025-08-20 18:06:24,644 - telegram_bot - INFO - Successfully sent update with 4 tokens
+2025-08-20 18:06:24,644 - __main__ - INFO - Starting automated scheduler...
+2025-08-20 18:06:24,645 - scheduler - INFO - Starting bot scheduler...
+2025-08-20 18:06:24,960 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8475181976:AAF0JjRZvSW6TLdHQqGOs1po7v4vwJwKTKk/sendMessage "HTTP/1.1 200 OK"
+2025-08-20 18:06:24,961 - telegram_bot - INFO - Message sent successfully to @blast_trendings
+2025-08-20 18:06:24,961 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2025-08-20 18:06:24,961 - scheduler - INFO - Scheduled job added: trending_update_interval
+2025-08-20 18:06:24,961 - scheduler - INFO - Sending immediate update...
+2025-08-20 18:06:24,961 - telegram_bot - INFO - Fetching trending tokens data...
+2025-08-20 18:06:24,961 - api_client - INFO - Fetching graduating tokens...
+2025-08-20 18:06:24,961 - api_client - INFO - Making API request to: https://steep-thunder-1d39.vapexmeli1.workers.dev/?category=graduating&sortField=bondingCurve&sortDirection=DESC&pageSize=3 (attempt 1)
+2025-08-20 18:06:25,120 - api_client - INFO - API request successful: 200
+2025-08-20 18:06:25,120 - api_client - INFO - Found 2 graduating tokens
+2025-08-20 18:06:25,120 - api_client - INFO - Fetching graduated tokens...
+2025-08-20 18:06:25,120 - api_client - INFO - Making API request to: https://steep-thunder-1d39.vapexmeli1.workers.dev/?category=graduated&sortField=lastTradeAt&sortDirection=DESC&pageSize=2 (attempt 1)
+2025-08-20 18:06:25,302 - api_client - INFO - API request successful: 200
+2025-08-20 18:06:25,302 - api_client - INFO - Found 2 graduated tokens
+2025-08-20 18:06:25,302 - api_client - INFO - Successfully processed 4 unique tokens
+2025-08-20 18:06:25,570 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8475181976:AAF0JjRZvSW6TLdHQqGOs1po7v4vwJwKTKk/sendMessage "HTTP/1.1 200 OK"
+2025-08-20 18:06:25,571 - telegram_bot - INFO - Message sent successfully to @blast_trendings
+2025-08-20 18:06:25,571 - telegram_bot - INFO - Successfully sent update with 4 tokens
+2025-08-20 18:06:25,572 - apscheduler.scheduler - INFO - Added job "Trending Tokens Update" to job store "default"
+2025-08-20 18:06:25,572 - apscheduler.scheduler - INFO - Scheduler started
+2025-08-20 18:06:25,572 - scheduler - INFO - Scheduler started successfully
+2025-08-20 18:06:25,572 - scheduler - INFO - Next update scheduled for: 2025-08-21 00:06:24 UTC
+2025-08-20 18:10:21,160 - __main__ - INFO - Starting Blast.fun Trending Tokens Bot...
+2025-08-20 18:10:21,161 - __main__ - INFO - Target channel: @blast_trendings
+2025-08-20 18:10:21,161 - __main__ - INFO - Posting interval: 6 hours
+2025-08-20 18:10:21,216 - __main__ - INFO - Testing API connection...
+2025-08-20 18:10:21,216 - api_client - INFO - Fetching graduating tokens...
+2025-08-20 18:10:21,216 - api_client - INFO - Making API request to: https://steep-thunder-1d39.vapexmeli1.workers.dev/?category=graduating&sortField=bondingCurve&sortDirection=DESC&pageSize=3 (attempt 1)
+2025-08-20 18:10:21,363 - __main__ - INFO - Starting Blast.fun Trending Tokens Bot...
+2025-08-20 18:10:21,364 - __main__ - INFO - Target channel: @blast_trendings
+2025-08-20 18:10:21,364 - __main__ - INFO - Posting interval: 6 hours
+2025-08-20 18:10:21,423 - __main__ - INFO - Testing API connection...
+2025-08-20 18:10:21,423 - api_client - INFO - Fetching graduating tokens...
+2025-08-20 18:10:21,424 - api_client - INFO - Making API request to: https://steep-thunder-1d39.vapexmeli1.workers.dev/?category=graduating&sortField=bondingCurve&sortDirection=DESC&pageSize=3 (attempt 1)
+2025-08-20 18:10:21,872 - api_client - INFO - API request successful: 200
+2025-08-20 18:10:21,872 - api_client - INFO - Found 3 graduating tokens
+2025-08-20 18:10:21,873 - api_client - INFO - Fetching graduated tokens...
+2025-08-20 18:10:21,873 - api_client - INFO - Making API request to: https://steep-thunder-1d39.vapexmeli1.workers.dev/?category=graduated&sortField=lastTradeAt&sortDirection=DESC&pageSize=2 (attempt 1)
+2025-08-20 18:10:22,041 - api_client - INFO - API request successful: 200
+2025-08-20 18:10:22,041 - api_client - INFO - Found 2 graduated tokens
+2025-08-20 18:10:22,041 - api_client - INFO - Successfully processed 5 unique tokens
+2025-08-20 18:10:22,041 - __main__ - INFO - API connection successful. Found 5 tokens
+2025-08-20 18:10:22,041 - __main__ - INFO - Sending initial test message...
+2025-08-20 18:10:22,041 - telegram_bot - INFO - Fetching trending tokens data...
+2025-08-20 18:10:22,041 - api_client - INFO - Fetching graduating tokens...
+2025-08-20 18:10:22,041 - api_client - INFO - Making API request to: https://steep-thunder-1d39.vapexmeli1.workers.dev/?category=graduating&sortField=bondingCurve&sortDirection=DESC&pageSize=3 (attempt 1)
+2025-08-20 18:10:22,122 - api_client - INFO - API request successful: 200
+2025-08-20 18:10:22,122 - api_client - INFO - Found 3 graduating tokens
+2025-08-20 18:10:22,123 - api_client - INFO - Fetching graduated tokens...
+2025-08-20 18:10:22,123 - api_client - INFO - Making API request to: https://steep-thunder-1d39.vapexmeli1.workers.dev/?category=graduated&sortField=lastTradeAt&sortDirection=DESC&pageSize=2 (attempt 1)
+2025-08-20 18:10:22,207 - api_client - INFO - API request successful: 200
+2025-08-20 18:10:22,207 - api_client - INFO - Found 3 graduating tokens
+2025-08-20 18:10:22,208 - api_client - INFO - Fetching graduated tokens...
+2025-08-20 18:10:22,208 - api_client - INFO - Making API request to: https://steep-thunder-1d39.vapexmeli1.workers.dev/?category=graduated&sortField=lastTradeAt&sortDirection=DESC&pageSize=2 (attempt 1)
+2025-08-20 18:10:22,352 - api_client - INFO - API request successful: 200
+2025-08-20 18:10:22,352 - api_client - INFO - Found 2 graduated tokens
+2025-08-20 18:10:22,352 - api_client - INFO - Successfully processed 5 unique tokens
+2025-08-20 18:10:22,352 - api_client - INFO - Fetching bonding curve tokens...
+2025-08-20 18:10:22,352 - api_client - INFO - Making API request to: https://steep-thunder-1d39.vapexmeli1.workers.dev/?category=graduating&sortField=bondingCurve&sortDirection=DESC&pageSize=2 (attempt 1)
+2025-08-20 18:10:22,525 - api_client - INFO - API request successful: 200
+2025-08-20 18:10:22,525 - api_client - INFO - Found 2 bonding curve tokens
+2025-08-20 18:10:22,526 - api_client - INFO - Successfully processed 2 bonding curve tokens
+2025-08-20 18:10:22,901 - api_client - INFO - API request successful: 200
+2025-08-20 18:10:22,902 - api_client - INFO - Found 2 graduated tokens
+2025-08-20 18:10:22,902 - api_client - INFO - Successfully processed 5 unique tokens
+2025-08-20 18:10:22,902 - __main__ - INFO - API connection successful. Found 5 tokens
+2025-08-20 18:10:22,902 - __main__ - INFO - Sending initial test message...
+2025-08-20 18:10:22,902 - telegram_bot - INFO - Fetching trending tokens data...
+2025-08-20 18:10:22,902 - api_client - INFO - Fetching graduating tokens...
+2025-08-20 18:10:22,902 - api_client - INFO - Making API request to: https://steep-thunder-1d39.vapexmeli1.workers.dev/?category=graduating&sortField=bondingCurve&sortDirection=DESC&pageSize=3 (attempt 1)
+2025-08-20 18:10:23,000 - api_client - INFO - API request successful: 200
+2025-08-20 18:10:23,000 - api_client - INFO - Found 3 graduating tokens
+2025-08-20 18:10:23,000 - api_client - INFO - Fetching graduated tokens...
+2025-08-20 18:10:23,000 - api_client - INFO - Making API request to: https://steep-thunder-1d39.vapexmeli1.workers.dev/?category=graduated&sortField=lastTradeAt&sortDirection=DESC&pageSize=2 (attempt 1)
+2025-08-20 18:10:23,006 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8475181976:AAF0JjRZvSW6TLdHQqGOs1po7v4vwJwKTKk/sendMessage "HTTP/1.1 200 OK"
+2025-08-20 18:10:23,008 - telegram_bot - INFO - Message sent successfully to @blast_trendings
+2025-08-20 18:10:23,008 - telegram_bot - INFO - Successfully sent update with 5 tokens
+2025-08-20 18:10:23,008 - __main__ - INFO - Starting automated scheduler...
+2025-08-20 18:10:23,009 - scheduler - INFO - Starting bot scheduler...
+2025-08-20 18:10:23,093 - api_client - INFO - API request successful: 200
+2025-08-20 18:10:23,093 - api_client - INFO - Found 2 graduated tokens
+2025-08-20 18:10:23,094 - api_client - INFO - Successfully processed 5 unique tokens
+2025-08-20 18:10:23,094 - api_client - INFO - Fetching bonding curve tokens...
+2025-08-20 18:10:23,094 - api_client - INFO - Making API request to: https://steep-thunder-1d39.vapexmeli1.workers.dev/?category=graduating&sortField=bondingCurve&sortDirection=DESC&pageSize=2 (attempt 1)
+2025-08-20 18:10:23,285 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8475181976:AAF0JjRZvSW6TLdHQqGOs1po7v4vwJwKTKk/sendMessage "HTTP/1.1 200 OK"
+2025-08-20 18:10:23,286 - telegram_bot - INFO - Message sent successfully to @blast_trendings
+2025-08-20 18:10:23,287 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2025-08-20 18:10:23,287 - scheduler - INFO - Scheduled job added: trending_update_interval
+2025-08-20 18:10:23,287 - scheduler - INFO - Sending immediate update...
+2025-08-20 18:10:23,287 - telegram_bot - INFO - Fetching trending tokens data...
+2025-08-20 18:10:23,287 - api_client - INFO - Fetching graduating tokens...
+2025-08-20 18:10:23,287 - api_client - INFO - Making API request to: https://steep-thunder-1d39.vapexmeli1.workers.dev/?category=graduating&sortField=bondingCurve&sortDirection=DESC&pageSize=3 (attempt 1)
+2025-08-20 18:10:23,437 - api_client - INFO - API request successful: 200
+2025-08-20 18:10:23,437 - api_client - INFO - Found 3 graduating tokens
+2025-08-20 18:10:23,437 - api_client - INFO - Fetching graduated tokens...
+2025-08-20 18:10:23,437 - api_client - INFO - Making API request to: https://steep-thunder-1d39.vapexmeli1.workers.dev/?category=graduated&sortField=lastTradeAt&sortDirection=DESC&pageSize=2 (attempt 1)
+2025-08-20 18:10:23,583 - api_client - INFO - API request successful: 200
+2025-08-20 18:10:23,583 - api_client - INFO - Found 2 graduated tokens
+2025-08-20 18:10:23,584 - api_client - INFO - Successfully processed 5 unique tokens
+2025-08-20 18:10:23,584 - api_client - INFO - Fetching bonding curve tokens...
+2025-08-20 18:10:23,584 - api_client - INFO - Making API request to: https://steep-thunder-1d39.vapexmeli1.workers.dev/?category=graduating&sortField=bondingCurve&sortDirection=DESC&pageSize=2 (attempt 1)
+2025-08-20 18:10:23,740 - api_client - INFO - API request successful: 200
+2025-08-20 18:10:23,740 - api_client - INFO - Found 2 bonding curve tokens
+2025-08-20 18:10:23,740 - api_client - INFO - Successfully processed 2 bonding curve tokens
+2025-08-20 18:10:24,012 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8475181976:AAF0JjRZvSW6TLdHQqGOs1po7v4vwJwKTKk/sendMessage "HTTP/1.1 200 OK"
+2025-08-20 18:10:24,013 - telegram_bot - INFO - Message sent successfully to @blast_trendings
+2025-08-20 18:10:24,013 - telegram_bot - INFO - Successfully sent update with 5 tokens
+2025-08-20 18:10:24,013 - apscheduler.scheduler - INFO - Added job "Trending Tokens Update" to job store "default"
+2025-08-20 18:10:24,014 - apscheduler.scheduler - INFO - Scheduler started
+2025-08-20 18:10:24,014 - scheduler - INFO - Scheduler started successfully
+2025-08-20 18:10:24,014 - scheduler - INFO - Next update scheduled for: 2025-08-21 00:10:23 UTC
+2025-08-20 18:10:25,693 - __main__ - INFO - Starting Blast.fun Trending Tokens Bot...
+2025-08-20 18:10:25,693 - __main__ - INFO - Target channel: @blast_trendings
+2025-08-20 18:10:25,694 - __main__ - INFO - Posting interval: 6 hours
+2025-08-20 18:10:25,743 - __main__ - INFO - Testing API connection...
+2025-08-20 18:10:25,743 - api_client - INFO - Fetching graduating tokens...
+2025-08-20 18:10:25,743 - api_client - INFO - Making API request to: https://steep-thunder-1d39.vapexmeli1.workers.dev/?category=graduating&sortField=bondingCurve&sortDirection=DESC&pageSize=3 (attempt 1)
+2025-08-20 18:10:26,151 - api_client - INFO - API request successful: 200
+2025-08-20 18:10:26,152 - api_client - INFO - Found 2 graduating tokens
+2025-08-20 18:10:26,152 - api_client - INFO - Fetching graduated tokens...
+2025-08-20 18:10:26,152 - api_client - INFO - Making API request to: https://steep-thunder-1d39.vapexmeli1.workers.dev/?category=graduated&sortField=lastTradeAt&sortDirection=DESC&pageSize=2 (attempt 1)
+2025-08-20 18:10:26,292 - api_client - INFO - API request successful: 200
+2025-08-20 18:10:26,292 - api_client - INFO - Found 2 graduated tokens
+2025-08-20 18:10:26,292 - api_client - INFO - Successfully processed 4 unique tokens
+2025-08-20 18:10:26,292 - __main__ - INFO - API connection successful. Found 4 tokens
+2025-08-20 18:10:26,293 - __main__ - INFO - Sending initial test message...
+2025-08-20 18:10:26,293 - telegram_bot - INFO - Fetching trending tokens data...
+2025-08-20 18:10:26,293 - api_client - INFO - Fetching graduating tokens...
+2025-08-20 18:10:26,293 - api_client - INFO - Making API request to: https://steep-thunder-1d39.vapexmeli1.workers.dev/?category=graduating&sortField=bondingCurve&sortDirection=DESC&pageSize=3 (attempt 1)
+2025-08-20 18:10:26,434 - api_client - INFO - API request successful: 200
+2025-08-20 18:10:26,434 - api_client - INFO - Found 2 graduating tokens
+2025-08-20 18:10:26,434 - api_client - INFO - Fetching graduated tokens...
+2025-08-20 18:10:26,434 - api_client - INFO - Making API request to: https://steep-thunder-1d39.vapexmeli1.workers.dev/?category=graduated&sortField=lastTradeAt&sortDirection=DESC&pageSize=2 (attempt 1)
+2025-08-20 18:10:26,567 - api_client - INFO - API request successful: 200
+2025-08-20 18:10:26,567 - api_client - INFO - Found 2 graduated tokens
+2025-08-20 18:10:26,567 - api_client - INFO - Successfully processed 4 unique tokens
+2025-08-20 18:10:26,567 - api_client - INFO - Fetching bonding curve tokens...
+2025-08-20 18:10:26,568 - api_client - INFO - Making API request to: https://steep-thunder-1d39.vapexmeli1.workers.dev/?category=graduating&sortField=bondingCurve&sortDirection=DESC&pageSize=2 (attempt 1)
+2025-08-20 18:10:26,723 - api_client - INFO - API request successful: 200
+2025-08-20 18:10:26,723 - api_client - INFO - Found 2 bonding curve tokens
+2025-08-20 18:10:26,723 - api_client - INFO - Successfully processed 2 bonding curve tokens
+2025-08-20 18:10:27,219 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8475181976:AAF0JjRZvSW6TLdHQqGOs1po7v4vwJwKTKk/sendMessage "HTTP/1.1 200 OK"
+2025-08-20 18:10:27,220 - telegram_bot - INFO - Message sent successfully to @blast_trendings
+2025-08-20 18:10:27,221 - telegram_bot - INFO - Successfully sent update with 4 tokens
+2025-08-20 18:10:27,221 - __main__ - INFO - Starting automated scheduler...
+2025-08-20 18:10:27,221 - scheduler - INFO - Starting bot scheduler...
+2025-08-20 18:10:27,496 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8475181976:AAF0JjRZvSW6TLdHQqGOs1po7v4vwJwKTKk/sendMessage "HTTP/1.1 200 OK"
+2025-08-20 18:10:27,498 - telegram_bot - INFO - Message sent successfully to @blast_trendings
+2025-08-20 18:10:27,498 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2025-08-20 18:10:27,498 - scheduler - INFO - Scheduled job added: trending_update_interval
+2025-08-20 18:10:27,498 - scheduler - INFO - Sending immediate update...
+2025-08-20 18:10:27,498 - telegram_bot - INFO - Fetching trending tokens data...
+2025-08-20 18:10:27,498 - api_client - INFO - Fetching graduating tokens...
+2025-08-20 18:10:27,498 - api_client - INFO - Making API request to: https://steep-thunder-1d39.vapexmeli1.workers.dev/?category=graduating&sortField=bondingCurve&sortDirection=DESC&pageSize=3 (attempt 1)
+2025-08-20 18:10:27,751 - api_client - INFO - API request successful: 200
+2025-08-20 18:10:27,752 - api_client - INFO - Found 3 graduating tokens
+2025-08-20 18:10:27,752 - api_client - INFO - Fetching graduated tokens...
+2025-08-20 18:10:27,752 - api_client - INFO - Making API request to: https://steep-thunder-1d39.vapexmeli1.workers.dev/?category=graduated&sortField=lastTradeAt&sortDirection=DESC&pageSize=2 (attempt 1)
+2025-08-20 18:10:27,900 - api_client - INFO - API request successful: 200
+2025-08-20 18:10:27,900 - api_client - INFO - Found 2 graduated tokens
+2025-08-20 18:10:27,900 - api_client - INFO - Successfully processed 5 unique tokens
+2025-08-20 18:10:27,900 - api_client - INFO - Fetching bonding curve tokens...
+2025-08-20 18:10:27,900 - api_client - INFO - Making API request to: https://steep-thunder-1d39.vapexmeli1.workers.dev/?category=graduating&sortField=bondingCurve&sortDirection=DESC&pageSize=2 (attempt 1)
+2025-08-20 18:10:28,057 - api_client - INFO - API request successful: 200
+2025-08-20 18:10:28,057 - api_client - INFO - Found 2 bonding curve tokens
+2025-08-20 18:10:28,057 - api_client - INFO - Successfully processed 2 bonding curve tokens
+2025-08-20 18:10:28,319 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8475181976:AAF0JjRZvSW6TLdHQqGOs1po7v4vwJwKTKk/sendMessage "HTTP/1.1 200 OK"
+2025-08-20 18:10:28,320 - telegram_bot - INFO - Message sent successfully to @blast_trendings
+2025-08-20 18:10:28,320 - telegram_bot - INFO - Successfully sent update with 5 tokens
+2025-08-20 18:10:28,321 - apscheduler.scheduler - INFO - Added job "Trending Tokens Update" to job store "default"
+2025-08-20 18:10:28,321 - apscheduler.scheduler - INFO - Scheduler started
+2025-08-20 18:10:28,321 - scheduler - INFO - Scheduler started successfully
+2025-08-20 18:10:28,321 - scheduler - INFO - Next update scheduled for: 2025-08-21 00:10:27 UTC
+2025-08-20 18:12:43,024 - __main__ - INFO - Starting Blast.fun Trending Tokens Bot...
+2025-08-20 18:12:43,024 - __main__ - INFO - Target channel: @blast_trendings
+2025-08-20 18:12:43,024 - __main__ - INFO - Posting interval: 6 hours
+2025-08-20 18:12:43,080 - __main__ - INFO - Testing API connection...
+2025-08-20 18:12:43,080 - api_client - INFO - Fetching graduating tokens...
+2025-08-20 18:12:43,081 - api_client - INFO - Making API request to: https://steep-thunder-1d39.vapexmeli1.workers.dev/?category=graduating&sortField=bondingCurve&sortDirection=DESC&pageSize=3 (attempt 1)
+2025-08-20 18:12:43,463 - api_client - INFO - API request successful: 200
+2025-08-20 18:12:43,463 - api_client - INFO - Found 3 graduating tokens
+2025-08-20 18:12:43,463 - api_client - INFO - Fetching graduated tokens...
+2025-08-20 18:12:43,463 - api_client - INFO - Making API request to: https://steep-thunder-1d39.vapexmeli1.workers.dev/?category=graduated&sortField=lastTradeAt&sortDirection=DESC&pageSize=2 (attempt 1)
+2025-08-20 18:12:43,606 - api_client - INFO - API request successful: 200
+2025-08-20 18:12:43,606 - api_client - INFO - Found 2 graduated tokens
+2025-08-20 18:12:43,606 - api_client - INFO - Successfully processed 5 unique tokens
+2025-08-20 18:12:43,606 - __main__ - INFO - API connection successful. Found 5 tokens
+2025-08-20 18:12:43,606 - __main__ - INFO - Sending initial test message...
+2025-08-20 18:12:43,606 - telegram_bot - INFO - Fetching trending tokens data...
+2025-08-20 18:12:43,607 - api_client - INFO - Fetching graduating tokens...
+2025-08-20 18:12:43,607 - api_client - INFO - Making API request to: https://steep-thunder-1d39.vapexmeli1.workers.dev/?category=graduating&sortField=bondingCurve&sortDirection=DESC&pageSize=3 (attempt 1)
+2025-08-20 18:12:43,761 - api_client - INFO - API request successful: 200
+2025-08-20 18:12:43,761 - api_client - INFO - Found 3 graduating tokens
+2025-08-20 18:12:43,761 - api_client - INFO - Fetching graduated tokens...
+2025-08-20 18:12:43,761 - api_client - INFO - Making API request to: https://steep-thunder-1d39.vapexmeli1.workers.dev/?category=graduated&sortField=lastTradeAt&sortDirection=DESC&pageSize=2 (attempt 1)
+2025-08-20 18:12:43,898 - api_client - INFO - API request successful: 200
+2025-08-20 18:12:43,898 - api_client - INFO - Found 2 graduated tokens
+2025-08-20 18:12:43,898 - api_client - INFO - Successfully processed 5 unique tokens
+2025-08-20 18:12:43,898 - api_client - INFO - Fetching bonding curve tokens...
+2025-08-20 18:12:43,899 - api_client - INFO - Making API request to: https://steep-thunder-1d39.vapexmeli1.workers.dev/?category=graduating&sortField=bondingCurve&sortDirection=DESC&pageSize=2 (attempt 1)
+2025-08-20 18:12:44,047 - api_client - INFO - API request successful: 200
+2025-08-20 18:12:44,048 - api_client - INFO - Found 2 bonding curve tokens
+2025-08-20 18:12:44,048 - api_client - INFO - Successfully processed 2 bonding curve tokens
+2025-08-20 18:12:44,529 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8475181976:AAF0JjRZvSW6TLdHQqGOs1po7v4vwJwKTKk/sendMessage "HTTP/1.1 200 OK"
+2025-08-20 18:12:44,530 - telegram_bot - INFO - Message sent successfully to @blast_trendings, ID: 24
+2025-08-20 18:12:44,530 - telegram_bot - INFO - Successfully updated message with 5 tokens
+2025-08-20 18:12:44,531 - __main__ - INFO - Starting automated scheduler...
+2025-08-20 18:12:44,531 - scheduler - INFO - Starting bot scheduler...
+2025-08-20 18:12:44,796 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8475181976:AAF0JjRZvSW6TLdHQqGOs1po7v4vwJwKTKk/sendMessage "HTTP/1.1 200 OK"
+2025-08-20 18:12:44,797 - telegram_bot - INFO - Message sent successfully to @blast_trendings, ID: 25
+2025-08-20 18:12:44,798 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2025-08-20 18:12:44,798 - scheduler - INFO - Scheduled job added: trending_update_interval
+2025-08-20 18:12:44,798 - scheduler - INFO - Sending immediate update...
+2025-08-20 18:12:44,798 - telegram_bot - INFO - Fetching trending tokens data...
+2025-08-20 18:12:44,798 - api_client - INFO - Fetching graduating tokens...
+2025-08-20 18:12:44,798 - api_client - INFO - Making API request to: https://steep-thunder-1d39.vapexmeli1.workers.dev/?category=graduating&sortField=bondingCurve&sortDirection=DESC&pageSize=3 (attempt 1)
+2025-08-20 18:12:44,947 - api_client - INFO - API request successful: 200
+2025-08-20 18:12:44,947 - api_client - INFO - Found 3 graduating tokens
+2025-08-20 18:12:44,948 - api_client - INFO - Fetching graduated tokens...
+2025-08-20 18:12:44,948 - api_client - INFO - Making API request to: https://steep-thunder-1d39.vapexmeli1.workers.dev/?category=graduated&sortField=lastTradeAt&sortDirection=DESC&pageSize=2 (attempt 1)
+2025-08-20 18:12:45,086 - api_client - INFO - API request successful: 200
+2025-08-20 18:12:45,086 - api_client - INFO - Found 2 graduated tokens
+2025-08-20 18:12:45,086 - api_client - INFO - Successfully processed 5 unique tokens
+2025-08-20 18:12:45,086 - api_client - INFO - Fetching bonding curve tokens...
+2025-08-20 18:12:45,087 - api_client - INFO - Making API request to: https://steep-thunder-1d39.vapexmeli1.workers.dev/?category=graduating&sortField=bondingCurve&sortDirection=DESC&pageSize=2 (attempt 1)
+2025-08-20 18:12:45,235 - api_client - INFO - API request successful: 200
+2025-08-20 18:12:45,235 - api_client - INFO - Found 2 bonding curve tokens
+2025-08-20 18:12:45,235 - api_client - INFO - Successfully processed 2 bonding curve tokens
+2025-08-20 18:12:45,563 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8475181976:AAF0JjRZvSW6TLdHQqGOs1po7v4vwJwKTKk/editMessageText "HTTP/1.1 200 OK"
+2025-08-20 18:12:45,564 - telegram_bot - INFO - Message edited successfully, ID: 25
+2025-08-20 18:12:45,564 - telegram_bot - INFO - Successfully updated message with 5 tokens
+2025-08-20 18:12:45,565 - apscheduler.scheduler - INFO - Added job "Trending Tokens Update" to job store "default"
+2025-08-20 18:12:45,565 - apscheduler.scheduler - INFO - Scheduler started
+2025-08-20 18:12:45,565 - scheduler - INFO - Scheduler started successfully
+2025-08-20 18:12:45,565 - scheduler - INFO - Next update scheduled for: 2025-08-21 00:12:44 UTC
+2025-08-20 18:14:28,840 - __main__ - INFO - Starting Blast.fun Trending Tokens Bot...
+2025-08-20 18:14:28,841 - __main__ - INFO - Target channel: @blast_trendings
+2025-08-20 18:14:28,841 - __main__ - INFO - Posting interval: 1 minutes
+2025-08-20 18:14:28,894 - __main__ - INFO - Testing API connection...
+2025-08-20 18:14:28,895 - api_client - INFO - Fetching graduating tokens...
+2025-08-20 18:14:28,895 - api_client - INFO - Making API request to: https://steep-thunder-1d39.vapexmeli1.workers.dev/?category=graduating&sortField=bondingCurve&sortDirection=DESC&pageSize=3 (attempt 1)
+2025-08-20 18:14:29,395 - api_client - INFO - API request successful: 200
+2025-08-20 18:14:29,395 - api_client - INFO - Found 3 graduating tokens
+2025-08-20 18:14:29,395 - api_client - INFO - Fetching graduated tokens...
+2025-08-20 18:14:29,395 - api_client - INFO - Making API request to: https://steep-thunder-1d39.vapexmeli1.workers.dev/?category=graduated&sortField=lastTradeAt&sortDirection=DESC&pageSize=2 (attempt 1)
+2025-08-20 18:14:29,598 - api_client - INFO - API request successful: 200
+2025-08-20 18:14:29,598 - api_client - INFO - Found 2 graduated tokens
+2025-08-20 18:14:29,598 - api_client - INFO - Successfully processed 5 unique tokens
+2025-08-20 18:14:29,598 - __main__ - INFO - API connection successful. Found 5 tokens
+2025-08-20 18:14:29,598 - __main__ - INFO - Sending initial test message...
+2025-08-20 18:14:29,599 - telegram_bot - INFO - Fetching trending tokens data...
+2025-08-20 18:14:29,599 - api_client - INFO - Fetching graduating tokens...
+2025-08-20 18:14:29,599 - api_client - INFO - Making API request to: https://steep-thunder-1d39.vapexmeli1.workers.dev/?category=graduating&sortField=bondingCurve&sortDirection=DESC&pageSize=3 (attempt 1)
+2025-08-20 18:14:29,779 - api_client - INFO - API request successful: 200
+2025-08-20 18:14:29,780 - api_client - INFO - Found 3 graduating tokens
+2025-08-20 18:14:29,780 - api_client - INFO - Fetching graduated tokens...
+2025-08-20 18:14:29,780 - api_client - INFO - Making API request to: https://steep-thunder-1d39.vapexmeli1.workers.dev/?category=graduated&sortField=lastTradeAt&sortDirection=DESC&pageSize=2 (attempt 1)
+2025-08-20 18:14:29,955 - api_client - INFO - API request successful: 200
+2025-08-20 18:14:29,956 - api_client - INFO - Found 2 graduated tokens
+2025-08-20 18:14:29,956 - api_client - INFO - Successfully processed 5 unique tokens
+2025-08-20 18:14:29,956 - api_client - INFO - Fetching bonding curve tokens...
+2025-08-20 18:14:29,956 - api_client - INFO - Making API request to: https://steep-thunder-1d39.vapexmeli1.workers.dev/?category=graduating&sortField=bondingCurve&sortDirection=DESC&pageSize=2 (attempt 1)
+2025-08-20 18:14:30,141 - api_client - INFO - API request successful: 200
+2025-08-20 18:14:30,141 - api_client - INFO - Found 2 bonding curve tokens
+2025-08-20 18:14:30,141 - api_client - INFO - Successfully processed 2 bonding curve tokens
+2025-08-20 18:14:30,141 - telegram_bot - INFO - No existing message found, sending initial post...
+2025-08-20 18:14:30,632 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8475181976:AAF0JjRZvSW6TLdHQqGOs1po7v4vwJwKTKk/sendMessage "HTTP/1.1 200 OK"
+2025-08-20 18:14:30,634 - telegram_bot - INFO - Message sent successfully to @blast_trendings, ID: 27
+2025-08-20 18:14:30,634 - telegram_bot - INFO - Successfully updated message with 5 tokens
+2025-08-20 18:14:30,634 - __main__ - INFO - Starting automated scheduler...
+2025-08-20 18:14:30,635 - scheduler - INFO - Starting bot scheduler...
+2025-08-20 18:14:30,635 - scheduler - ERROR - Error starting scheduler: 'Config' object has no attribute 'POST_INTERVAL_HOURS'
+Traceback (most recent call last):
+  File "/home/runner/workspace/scheduler.py", line 40, in start
+    await self.bot.send_startup_message()
+  File "/home/runner/workspace/telegram_bot.py", line 184, in send_startup_message
+    message = self.formatter.format_startup_message()
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/workspace/formatters.py", line 242, in format_startup_message
+    message += f"⏰ Update interval: {self.config.POST_INTERVAL_HOURS} hours\n"
+                                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Config' object has no attribute 'POST_INTERVAL_HOURS'
+2025-08-20 18:14:30,654 - asyncio - ERROR - Unclosed client session
+client_session: <aiohttp.client.ClientSession object at 0x7f2fe1c4b950>
+2025-08-20 18:14:30,654 - asyncio - ERROR - Unclosed connector
+connections: ['deque([(<aiohttp.client_proto.ResponseHandler object at 0x7f2fe14cecf0>, 29608.348593705)])']
+connector: <aiohttp.connector.TCPConnector object at 0x7f2fe1c75390>
+2025-08-20 18:14:47,317 - __main__ - INFO - Starting Blast.fun Trending Tokens Bot...
+2025-08-20 18:14:47,317 - __main__ - INFO - Target channel: @blast_trendings
+2025-08-20 18:14:47,317 - __main__ - INFO - Posting interval: 1 minutes
+2025-08-20 18:14:47,376 - __main__ - INFO - Testing API connection...
+2025-08-20 18:14:47,376 - api_client - INFO - Fetching graduating tokens...
+2025-08-20 18:14:47,376 - api_client - INFO - Making API request to: https://steep-thunder-1d39.vapexmeli1.workers.dev/?category=graduating&sortField=bondingCurve&sortDirection=DESC&pageSize=3 (attempt 1)
+2025-08-20 18:14:47,771 - api_client - INFO - API request successful: 200
+2025-08-20 18:14:47,772 - api_client - INFO - Found 2 graduating tokens
+2025-08-20 18:14:47,772 - api_client - INFO - Fetching graduated tokens...
+2025-08-20 18:14:47,772 - api_client - INFO - Making API request to: https://steep-thunder-1d39.vapexmeli1.workers.dev/?category=graduated&sortField=lastTradeAt&sortDirection=DESC&pageSize=2 (attempt 1)
+2025-08-20 18:14:47,942 - api_client - INFO - API request successful: 200
+2025-08-20 18:14:47,942 - api_client - INFO - Found 2 graduated tokens
+2025-08-20 18:14:47,942 - api_client - INFO - Successfully processed 4 unique tokens
+2025-08-20 18:14:47,942 - __main__ - INFO - API connection successful. Found 4 tokens
+2025-08-20 18:14:47,942 - __main__ - INFO - Sending initial test message...
+2025-08-20 18:14:47,943 - telegram_bot - INFO - Fetching trending tokens data...
+2025-08-20 18:14:47,943 - api_client - INFO - Fetching graduating tokens...
+2025-08-20 18:14:47,943 - api_client - INFO - Making API request to: https://steep-thunder-1d39.vapexmeli1.workers.dev/?category=graduating&sortField=bondingCurve&sortDirection=DESC&pageSize=3 (attempt 1)
+2025-08-20 18:14:48,099 - api_client - INFO - API request successful: 200
+2025-08-20 18:14:48,099 - api_client - INFO - Found 2 graduating tokens
+2025-08-20 18:14:48,100 - api_client - INFO - Fetching graduated tokens...
+2025-08-20 18:14:48,100 - api_client - INFO - Making API request to: https://steep-thunder-1d39.vapexmeli1.workers.dev/?category=graduated&sortField=lastTradeAt&sortDirection=DESC&pageSize=2 (attempt 1)
+2025-08-20 18:14:48,248 - api_client - INFO - API request successful: 200
+2025-08-20 18:14:48,248 - api_client - INFO - Found 2 graduated tokens
+2025-08-20 18:14:48,248 - api_client - INFO - Successfully processed 4 unique tokens
+2025-08-20 18:14:48,248 - api_client - INFO - Fetching bonding curve tokens...
+2025-08-20 18:14:48,249 - api_client - INFO - Making API request to: https://steep-thunder-1d39.vapexmeli1.workers.dev/?category=graduating&sortField=bondingCurve&sortDirection=DESC&pageSize=2 (attempt 1)
+2025-08-20 18:14:48,410 - api_client - INFO - API request successful: 200
+2025-08-20 18:14:48,410 - api_client - INFO - Found 2 bonding curve tokens
+2025-08-20 18:14:48,410 - api_client - INFO - Successfully processed 2 bonding curve tokens
+2025-08-20 18:14:48,410 - telegram_bot - INFO - No existing message found, sending initial post...
+2025-08-20 18:14:49,012 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8475181976:AAF0JjRZvSW6TLdHQqGOs1po7v4vwJwKTKk/sendMessage "HTTP/1.1 200 OK"
+2025-08-20 18:14:49,013 - telegram_bot - INFO - Message sent successfully to @blast_trendings, ID: 28
+2025-08-20 18:14:49,013 - telegram_bot - INFO - Successfully updated message with 4 tokens
+2025-08-20 18:14:49,013 - __main__ - INFO - Starting automated scheduler...
+2025-08-20 18:14:49,014 - scheduler - INFO - Starting bot scheduler...
+2025-08-20 18:14:49,273 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8475181976:AAF0JjRZvSW6TLdHQqGOs1po7v4vwJwKTKk/sendMessage "HTTP/1.1 200 OK"
+2025-08-20 18:14:49,274 - telegram_bot - INFO - Message sent successfully to @blast_trendings, ID: 29
+2025-08-20 18:14:49,275 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2025-08-20 18:14:49,275 - scheduler - INFO - Scheduled job added: trending_update_interval
+2025-08-20 18:14:49,275 - scheduler - INFO - Sending immediate update...
+2025-08-20 18:14:49,275 - telegram_bot - INFO - Fetching trending tokens data...
+2025-08-20 18:14:49,275 - api_client - INFO - Fetching graduating tokens...
+2025-08-20 18:14:49,275 - api_client - INFO - Making API request to: https://steep-thunder-1d39.vapexmeli1.workers.dev/?category=graduating&sortField=bondingCurve&sortDirection=DESC&pageSize=3 (attempt 1)
+2025-08-20 18:14:49,422 - api_client - INFO - API request successful: 200
+2025-08-20 18:14:49,422 - api_client - INFO - Found 2 graduating tokens
+2025-08-20 18:14:49,423 - api_client - INFO - Fetching graduated tokens...
+2025-08-20 18:14:49,423 - api_client - INFO - Making API request to: https://steep-thunder-1d39.vapexmeli1.workers.dev/?category=graduated&sortField=lastTradeAt&sortDirection=DESC&pageSize=2 (attempt 1)
+2025-08-20 18:14:49,593 - api_client - INFO - API request successful: 200
+2025-08-20 18:14:49,593 - api_client - INFO - Found 2 graduated tokens
+2025-08-20 18:14:49,593 - api_client - INFO - Successfully processed 4 unique tokens
+2025-08-20 18:14:49,593 - api_client - INFO - Fetching bonding curve tokens...
+2025-08-20 18:14:49,593 - api_client - INFO - Making API request to: https://steep-thunder-1d39.vapexmeli1.workers.dev/?category=graduating&sortField=bondingCurve&sortDirection=DESC&pageSize=2 (attempt 1)
+2025-08-20 18:14:49,746 - api_client - INFO - API request successful: 200
+2025-08-20 18:14:49,747 - api_client - INFO - Found 2 bonding curve tokens
+2025-08-20 18:14:49,747 - api_client - INFO - Successfully processed 2 bonding curve tokens
+2025-08-20 18:14:49,986 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8475181976:AAF0JjRZvSW6TLdHQqGOs1po7v4vwJwKTKk/editMessageText "HTTP/1.1 200 OK"
+2025-08-20 18:14:49,987 - telegram_bot - INFO - Message edited successfully, ID: 29
+2025-08-20 18:14:49,987 - telegram_bot - INFO - Successfully updated message with 4 tokens
+2025-08-20 18:14:49,988 - apscheduler.scheduler - INFO - Added job "Trending Tokens Update" to job store "default"
+2025-08-20 18:14:49,988 - apscheduler.scheduler - INFO - Scheduler started
+2025-08-20 18:14:49,988 - scheduler - INFO - Scheduler started successfully
+2025-08-20 18:14:49,988 - scheduler - INFO - Next update scheduled for: 2025-08-20 18:15:49 UTC
+2025-08-20 18:15:49,306 - apscheduler.executors.default - INFO - Running job "Trending Tokens Update (trigger: interval[0:01:00], next run at: 2025-08-20 18:16:49 UTC)" (scheduled at 2025-08-20 18:15:49.274867+00:00)
+2025-08-20 18:15:49,306 - scheduler - INFO - Executing scheduled trending update...
+2025-08-20 18:15:49,308 - telegram_bot - INFO - Fetching trending tokens data...
+2025-08-20 18:15:49,308 - api_client - INFO - Fetching graduating tokens...
+2025-08-20 18:15:49,308 - api_client - INFO - Making API request to: https://steep-thunder-1d39.vapexmeli1.workers.dev/?category=graduating&sortField=bondingCurve&sortDirection=DESC&pageSize=3 (attempt 1)
+2025-08-20 18:15:49,752 - api_client - INFO - API request successful: 200
+2025-08-20 18:15:49,752 - api_client - INFO - Found 2 graduating tokens
+2025-08-20 18:15:49,752 - api_client - INFO - Fetching graduated tokens...
+2025-08-20 18:15:49,752 - api_client - INFO - Making API request to: https://steep-thunder-1d39.vapexmeli1.workers.dev/?category=graduated&sortField=lastTradeAt&sortDirection=DESC&pageSize=2 (attempt 1)
+2025-08-20 18:15:49,923 - api_client - INFO - API request successful: 200
+2025-08-20 18:15:49,923 - api_client - INFO - Found 2 graduated tokens
+2025-08-20 18:15:49,923 - api_client - INFO - Successfully processed 4 unique tokens
+2025-08-20 18:15:49,923 - api_client - INFO - Fetching bonding curve tokens...
+2025-08-20 18:15:49,923 - api_client - INFO - Making API request to: https://steep-thunder-1d39.vapexmeli1.workers.dev/?category=graduating&sortField=bondingCurve&sortDirection=DESC&pageSize=2 (attempt 1)
+2025-08-20 18:15:50,106 - api_client - INFO - API request successful: 200
+2025-08-20 18:15:50,106 - api_client - INFO - Found 2 bonding curve tokens
+2025-08-20 18:15:50,107 - api_client - INFO - Successfully processed 2 bonding curve tokens
+2025-08-20 18:15:50,605 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8475181976:AAF0JjRZvSW6TLdHQqGOs1po7v4vwJwKTKk/editMessageText "HTTP/1.1 200 OK"
+2025-08-20 18:15:50,606 - telegram_bot - INFO - Message edited successfully, ID: 29
+2025-08-20 18:15:50,606 - telegram_bot - INFO - Successfully updated message with 4 tokens
+2025-08-20 18:15:50,607 - scheduler - INFO - Scheduled update completed successfully
+2025-08-20 18:15:50,607 - apscheduler.executors.default - INFO - Job "Trending Tokens Update (trigger: interval[0:01:00], next run at: 2025-08-20 18:16:49 UTC)" executed successfully
+2025-08-20 18:15:50,607 - scheduler - INFO - Job executed successfully: trending_update_interval
+2025-08-20 18:15:50,607 - scheduler - INFO - Next run time: 2025-08-20 18:16:49 UTC
+2025-08-20 18:16:49,302 - apscheduler.executors.default - INFO - Running job "Trending Tokens Update (trigger: interval[0:01:00], next run at: 2025-08-20 18:17:49 UTC)" (scheduled at 2025-08-20 18:16:49.274867+00:00)
+2025-08-20 18:16:49,303 - scheduler - INFO - Executing scheduled trending update...
+2025-08-20 18:16:49,303 - telegram_bot - INFO - Fetching trending tokens data...
+2025-08-20 18:16:49,303 - api_client - INFO - Fetching graduating tokens...
+2025-08-20 18:16:49,303 - api_client - INFO - Making API request to: https://steep-thunder-1d39.vapexmeli1.workers.dev/?category=graduating&sortField=bondingCurve&sortDirection=DESC&pageSize=3 (attempt 1)
+2025-08-20 18:16:49,720 - api_client - INFO - API request successful: 200
+2025-08-20 18:16:49,720 - api_client - INFO - Found 3 graduating tokens
+2025-08-20 18:16:49,720 - api_client - INFO - Fetching graduated tokens...
+2025-08-20 18:16:49,720 - api_client - INFO - Making API request to: https://steep-thunder-1d39.vapexmeli1.workers.dev/?category=graduated&sortField=lastTradeAt&sortDirection=DESC&pageSize=2 (attempt 1)
+2025-08-20 18:16:49,899 - api_client - INFO - API request successful: 200
+2025-08-20 18:16:49,899 - api_client - INFO - Found 2 graduated tokens
+2025-08-20 18:16:49,899 - api_client - INFO - Successfully processed 5 unique tokens
+2025-08-20 18:16:49,899 - api_client - INFO - Fetching bonding curve tokens...
+2025-08-20 18:16:49,899 - api_client - INFO - Making API request to: https://steep-thunder-1d39.vapexmeli1.workers.dev/?category=graduating&sortField=bondingCurve&sortDirection=DESC&pageSize=2 (attempt 1)
+2025-08-20 18:16:50,065 - api_client - INFO - API request successful: 200
+2025-08-20 18:16:50,065 - api_client - INFO - Found 2 bonding curve tokens
+2025-08-20 18:16:50,065 - api_client - INFO - Successfully processed 2 bonding curve tokens
+2025-08-20 18:16:50,678 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8475181976:AAF0JjRZvSW6TLdHQqGOs1po7v4vwJwKTKk/editMessageText "HTTP/1.1 200 OK"
+2025-08-20 18:16:50,679 - telegram_bot - INFO - Message edited successfully, ID: 29
+2025-08-20 18:16:50,679 - telegram_bot - INFO - Successfully updated message with 5 tokens
+2025-08-20 18:16:50,679 - scheduler - INFO - Scheduled update completed successfully
+2025-08-20 18:16:50,679 - apscheduler.executors.default - INFO - Job "Trending Tokens Update (trigger: interval[0:01:00], next run at: 2025-08-20 18:17:49 UTC)" executed successfully
+2025-08-20 18:16:50,680 - scheduler - INFO - Job executed successfully: trending_update_interval
+2025-08-20 18:16:50,680 - scheduler - INFO - Next run time: 2025-08-20 18:17:49 UTC
+2025-08-20 18:17:49,303 - apscheduler.executors.default - INFO - Running job "Trending Tokens Update (trigger: interval[0:01:00], next run at: 2025-08-20 18:18:49 UTC)" (scheduled at 2025-08-20 18:17:49.274867+00:00)
+2025-08-20 18:17:49,304 - scheduler - INFO - Executing scheduled trending update...
+2025-08-20 18:17:49,304 - telegram_bot - INFO - Fetching trending tokens data...
+2025-08-20 18:17:49,304 - api_client - INFO - Fetching graduating tokens...
+2025-08-20 18:17:49,304 - api_client - INFO - Making API request to: https://steep-thunder-1d39.vapexmeli1.workers.dev/?category=graduating&sortField=bondingCurve&sortDirection=DESC&pageSize=3 (attempt 1)
+2025-08-20 18:17:49,770 - api_client - INFO - API request successful: 200
+2025-08-20 18:17:49,771 - api_client - INFO - Found 3 graduating tokens
+2025-08-20 18:17:49,771 - api_client - INFO - Fetching graduated tokens...
+2025-08-20 18:17:49,771 - api_client - INFO - Making API request to: https://steep-thunder-1d39.vapexmeli1.workers.dev/?category=graduated&sortField=lastTradeAt&sortDirection=DESC&pageSize=2 (attempt 1)
+2025-08-20 18:17:49,945 - api_client - INFO - API request successful: 200
+2025-08-20 18:17:49,945 - api_client - INFO - Found 2 graduated tokens
+2025-08-20 18:17:49,945 - api_client - INFO - Successfully processed 5 unique tokens
+2025-08-20 18:17:49,946 - api_client - INFO - Fetching bonding curve tokens...
+2025-08-20 18:17:49,946 - api_client - INFO - Making API request to: https://steep-thunder-1d39.vapexmeli1.workers.dev/?category=graduating&sortField=bondingCurve&sortDirection=DESC&pageSize=2 (attempt 1)
+2025-08-20 18:17:50,096 - api_client - INFO - API request successful: 200
+2025-08-20 18:17:50,096 - api_client - INFO - Found 2 bonding curve tokens
+2025-08-20 18:17:50,096 - api_client - INFO - Successfully processed 2 bonding curve tokens
+2025-08-20 18:17:50,569 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8475181976:AAF0JjRZvSW6TLdHQqGOs1po7v4vwJwKTKk/editMessageText "HTTP/1.1 200 OK"
+2025-08-20 18:17:50,570 - telegram_bot - INFO - Message edited successfully, ID: 29
+2025-08-20 18:17:50,570 - telegram_bot - INFO - Successfully updated message with 5 tokens
+2025-08-20 18:17:50,571 - scheduler - INFO - Scheduled update completed successfully
+2025-08-20 18:17:50,571 - apscheduler.executors.default - INFO - Job "Trending Tokens Update (trigger: interval[0:01:00], next run at: 2025-08-20 18:18:49 UTC)" executed successfully
+2025-08-20 18:17:50,571 - scheduler - INFO - Job executed successfully: trending_update_interval
+2025-08-20 18:17:50,571 - scheduler - INFO - Next run time: 2025-08-20 18:18:49 UTC
+2025-08-20 18:18:49,303 - apscheduler.executors.default - INFO - Running job "Trending Tokens Update (trigger: interval[0:01:00], next run at: 2025-08-20 18:19:49 UTC)" (scheduled at 2025-08-20 18:18:49.274867+00:00)
+2025-08-20 18:18:49,304 - scheduler - INFO - Executing scheduled trending update...
+2025-08-20 18:18:49,304 - telegram_bot - INFO - Fetching trending tokens data...
+2025-08-20 18:18:49,304 - api_client - INFO - Fetching graduating tokens...
+2025-08-20 18:18:49,304 - api_client - INFO - Making API request to: https://steep-thunder-1d39.vapexmeli1.workers.dev/?category=graduating&sortField=bondingCurve&sortDirection=DESC&pageSize=3 (attempt 1)
+2025-08-20 18:18:49,775 - api_client - INFO - API request successful: 200
+2025-08-20 18:18:49,775 - api_client - INFO - Found 3 graduating tokens
+2025-08-20 18:18:49,775 - api_client - INFO - Fetching graduated tokens...
+2025-08-20 18:18:49,775 - api_client - INFO - Making API request to: https://steep-thunder-1d39.vapexmeli1.workers.dev/?category=graduated&sortField=lastTradeAt&sortDirection=DESC&pageSize=2 (attempt 1)
+2025-08-20 18:18:49,931 - api_client - INFO - API request successful: 200
+2025-08-20 18:18:49,931 - api_client - INFO - Found 2 graduated tokens
+2025-08-20 18:18:49,932 - api_client - INFO - Successfully processed 5 unique tokens
+2025-08-20 18:18:49,932 - api_client - INFO - Fetching bonding curve tokens...
+2025-08-20 18:18:49,932 - api_client - INFO - Making API request to: https://steep-thunder-1d39.vapexmeli1.workers.dev/?category=graduating&sortField=bondingCurve&sortDirection=DESC&pageSize=2 (attempt 1)
+2025-08-20 18:18:50,108 - api_client - INFO - API request successful: 200
+2025-08-20 18:18:50,108 - api_client - INFO - Found 2 bonding curve tokens
+2025-08-20 18:18:50,108 - api_client - INFO - Successfully processed 2 bonding curve tokens
+2025-08-20 18:18:50,598 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8475181976:AAF0JjRZvSW6TLdHQqGOs1po7v4vwJwKTKk/editMessageText "HTTP/1.1 200 OK"
+2025-08-20 18:18:50,599 - telegram_bot - INFO - Message edited successfully, ID: 29
+2025-08-20 18:18:50,599 - telegram_bot - INFO - Successfully updated message with 5 tokens
+2025-08-20 18:18:50,599 - scheduler - INFO - Scheduled update completed successfully
+2025-08-20 18:18:50,599 - apscheduler.executors.default - INFO - Job "Trending Tokens Update (trigger: interval[0:01:00], next run at: 2025-08-20 18:19:49 UTC)" executed successfully
+2025-08-20 18:18:50,600 - scheduler - INFO - Job executed successfully: trending_update_interval
+2025-08-20 18:18:50,600 - scheduler - INFO - Next run time: 2025-08-20 18:19:49 UTC
+2025-08-20 18:19:49,303 - apscheduler.executors.default - INFO - Running job "Trending Tokens Update (trigger: interval[0:01:00], next run at: 2025-08-20 18:20:49 UTC)" (scheduled at 2025-08-20 18:19:49.274867+00:00)
+2025-08-20 18:19:49,303 - scheduler - INFO - Executing scheduled trending update...
+2025-08-20 18:19:49,303 - telegram_bot - INFO - Fetching trending tokens data...
+2025-08-20 18:19:49,304 - api_client - INFO - Fetching graduating tokens...
+2025-08-20 18:19:49,304 - api_client - INFO - Making API request to: https://steep-thunder-1d39.vapexmeli1.workers.dev/?category=graduating&sortField=bondingCurve&sortDirection=DESC&pageSize=3 (attempt 1)
+2025-08-20 18:19:49,716 - api_client - INFO - API request successful: 200
+2025-08-20 18:19:49,716 - api_client - INFO - Found 3 graduating tokens
+2025-08-20 18:19:49,716 - api_client - INFO - Fetching graduated tokens...
+2025-08-20 18:19:49,716 - api_client - INFO - Making API request to: https://steep-thunder-1d39.vapexmeli1.workers.dev/?category=graduated&sortField=lastTradeAt&sortDirection=DESC&pageSize=2 (attempt 1)
+2025-08-20 18:19:49,860 - api_client - INFO - API request successful: 200
+2025-08-20 18:19:49,860 - api_client - INFO - Found 2 graduated tokens
+2025-08-20 18:19:49,861 - api_client - INFO - Successfully processed 5 unique tokens
+2025-08-20 18:19:49,861 - api_client - INFO - Fetching bonding curve tokens...
+2025-08-20 18:19:49,861 - api_client - INFO - Making API request to: https://steep-thunder-1d39.vapexmeli1.workers.dev/?category=graduating&sortField=bondingCurve&sortDirection=DESC&pageSize=2 (attempt 1)
+2025-08-20 18:19:50,008 - api_client - INFO - API request successful: 200
+2025-08-20 18:19:50,008 - api_client - INFO - Found 2 bonding curve tokens
+2025-08-20 18:19:50,008 - api_client - INFO - Successfully processed 2 bonding curve tokens
+2025-08-20 18:19:50,327 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8475181976:AAF0JjRZvSW6TLdHQqGOs1po7v4vwJwKTKk/editMessageText "HTTP/1.1 400 Bad Request"
+2025-08-20 18:19:50,327 - telegram_bot - WARNING - Telegram error: There is no text in the message to edit (attempt 1)
+2025-08-20 18:19:52,436 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8475181976:AAF0JjRZvSW6TLdHQqGOs1po7v4vwJwKTKk/editMessageText "HTTP/1.1 400 Bad Request"
+2025-08-20 18:19:52,437 - telegram_bot - WARNING - Telegram error: There is no text in the message to edit (attempt 2)
+2025-08-20 18:19:55,549 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8475181976:AAF0JjRZvSW6TLdHQqGOs1po7v4vwJwKTKk/editMessageText "HTTP/1.1 400 Bad Request"
+2025-08-20 18:19:55,550 - telegram_bot - WARNING - Telegram error: There is no text in the message to edit (attempt 3)
+2025-08-20 18:19:59,553 - telegram_bot - ERROR - Failed to edit message after 3 attempts
+2025-08-20 18:19:59,921 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8475181976:AAF0JjRZvSW6TLdHQqGOs1po7v4vwJwKTKk/sendMessage "HTTP/1.1 200 OK"
+2025-08-20 18:19:59,922 - telegram_bot - INFO - Message sent successfully to @blast_trendings, ID: 30
+2025-08-20 18:19:59,922 - telegram_bot - INFO - Successfully updated message with 5 tokens
+2025-08-20 18:19:59,923 - scheduler - INFO - Scheduled update completed successfully
+2025-08-20 18:19:59,923 - apscheduler.executors.default - INFO - Job "Trending Tokens Update (trigger: interval[0:01:00], next run at: 2025-08-20 18:20:49 UTC)" executed successfully
+2025-08-20 18:19:59,923 - scheduler - INFO - Job executed successfully: trending_update_interval
+2025-08-20 18:19:59,923 - scheduler - INFO - Next run time: 2025-08-20 18:20:49 UTC
+2025-08-20 18:20:49,305 - apscheduler.executors.default - INFO - Running job "Trending Tokens Update (trigger: interval[0:01:00], next run at: 2025-08-20 18:21:49 UTC)" (scheduled at 2025-08-20 18:20:49.274867+00:00)
+2025-08-20 18:20:49,305 - scheduler - INFO - Executing scheduled trending update...
+2025-08-20 18:20:49,305 - telegram_bot - INFO - Fetching trending tokens data...
+2025-08-20 18:20:49,305 - api_client - INFO - Fetching graduating tokens...
+2025-08-20 18:20:49,305 - api_client - INFO - Making API request to: https://steep-thunder-1d39.vapexmeli1.workers.dev/?category=graduating&sortField=bondingCurve&sortDirection=DESC&pageSize=3 (attempt 1)
+2025-08-20 18:20:49,672 - api_client - INFO - API request successful: 200
+2025-08-20 18:20:49,672 - api_client - INFO - Found 2 graduating tokens
+2025-08-20 18:20:49,672 - api_client - INFO - Fetching graduated tokens...
+2025-08-20 18:20:49,672 - api_client - INFO - Making API request to: https://steep-thunder-1d39.vapexmeli1.workers.dev/?category=graduated&sortField=lastTradeAt&sortDirection=DESC&pageSize=2 (attempt 1)
+2025-08-20 18:20:49,817 - api_client - INFO - API request successful: 200
+2025-08-20 18:20:49,818 - api_client - INFO - Found 2 graduated tokens
+2025-08-20 18:20:49,818 - api_client - INFO - Successfully processed 4 unique tokens
+2025-08-20 18:20:49,818 - api_client - INFO - Fetching bonding curve tokens...
+2025-08-20 18:20:49,818 - api_client - INFO - Making API request to: https://steep-thunder-1d39.vapexmeli1.workers.dev/?category=graduating&sortField=bondingCurve&sortDirection=DESC&pageSize=2 (attempt 1)
+2025-08-20 18:20:49,956 - api_client - INFO - API request successful: 200
+2025-08-20 18:20:49,956 - api_client - INFO - Found 2 bonding curve tokens
+2025-08-20 18:20:49,956 - api_client - INFO - Successfully processed 2 bonding curve tokens
+2025-08-20 18:20:50,681 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8475181976:AAF0JjRZvSW6TLdHQqGOs1po7v4vwJwKTKk/editMessageText "HTTP/1.1 200 OK"
+2025-08-20 18:20:50,682 - telegram_bot - INFO - Message edited successfully, ID: 30
+2025-08-20 18:20:50,682 - telegram_bot - INFO - Successfully updated message with 4 tokens
+2025-08-20 18:20:50,682 - scheduler - INFO - Scheduled update completed successfully
+2025-08-20 18:20:50,682 - apscheduler.executors.default - INFO - Job "Trending Tokens Update (trigger: interval[0:01:00], next run at: 2025-08-20 18:21:49 UTC)" executed successfully
+2025-08-20 18:20:50,683 - scheduler - INFO - Job executed successfully: trending_update_interval
+2025-08-20 18:20:50,683 - scheduler - INFO - Next run time: 2025-08-20 18:21:49 UTC
+2025-08-20 18:21:49,304 - apscheduler.executors.default - INFO - Running job "Trending Tokens Update (trigger: interval[0:01:00], next run at: 2025-08-20 18:22:49 UTC)" (scheduled at 2025-08-20 18:21:49.274867+00:00)
+2025-08-20 18:21:49,304 - scheduler - INFO - Executing scheduled trending update...
+2025-08-20 18:21:49,304 - telegram_bot - INFO - Fetching trending tokens data...
+2025-08-20 18:21:49,304 - api_client - INFO - Fetching graduating tokens...
+2025-08-20 18:21:49,305 - api_client - INFO - Making API request to: https://steep-thunder-1d39.vapexmeli1.workers.dev/?category=graduating&sortField=bondingCurve&sortDirection=DESC&pageSize=3 (attempt 1)
+2025-08-20 18:21:49,683 - api_client - INFO - API request successful: 200
+2025-08-20 18:21:49,683 - api_client - INFO - Found 2 graduating tokens
+2025-08-20 18:21:49,683 - api_client - INFO - Fetching graduated tokens...
+2025-08-20 18:21:49,684 - api_client - INFO - Making API request to: https://steep-thunder-1d39.vapexmeli1.workers.dev/?category=graduated&sortField=lastTradeAt&sortDirection=DESC&pageSize=2 (attempt 1)
+2025-08-20 18:21:49,819 - api_client - INFO - API request successful: 200
+2025-08-20 18:21:49,819 - api_client - INFO - Found 2 graduated tokens
+2025-08-20 18:21:49,820 - api_client - INFO - Successfully processed 4 unique tokens
+2025-08-20 18:21:49,820 - api_client - INFO - Fetching bonding curve tokens...
+2025-08-20 18:21:49,820 - api_client - INFO - Making API request to: https://steep-thunder-1d39.vapexmeli1.workers.dev/?category=graduating&sortField=bondingCurve&sortDirection=DESC&pageSize=2 (attempt 1)
+2025-08-20 18:21:50,191 - api_client - INFO - API request successful: 200
+2025-08-20 18:21:50,191 - api_client - INFO - Found 2 bonding curve tokens
+2025-08-20 18:21:50,192 - api_client - INFO - Successfully processed 2 bonding curve tokens
+2025-08-20 18:21:50,727 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8475181976:AAF0JjRZvSW6TLdHQqGOs1po7v4vwJwKTKk/editMessageText "HTTP/1.1 200 OK"
+2025-08-20 18:21:50,728 - telegram_bot - INFO - Message edited successfully, ID: 30
+2025-08-20 18:21:50,728 - telegram_bot - INFO - Successfully updated message with 4 tokens
+2025-08-20 18:21:50,729 - scheduler - INFO - Scheduled update completed successfully
+2025-08-20 18:21:50,729 - apscheduler.executors.default - INFO - Job "Trending Tokens Update (trigger: interval[0:01:00], next run at: 2025-08-20 18:22:49 UTC)" executed successfully
+2025-08-20 18:21:50,729 - scheduler - INFO - Job executed successfully: trending_update_interval
+2025-08-20 18:21:50,729 - scheduler - INFO - Next run time: 2025-08-20 18:22:49 UTC
+2025-08-20 18:22:29,068 - __main__ - INFO - Starting Blast.fun Trending Tokens Bot...
+2025-08-20 18:22:29,068 - __main__ - INFO - Target channel: @blast_trendings
+2025-08-20 18:22:29,068 - __main__ - INFO - Posting interval: 1 minutes
+2025-08-20 18:22:29,120 - __main__ - INFO - Testing API connection...
+2025-08-20 18:22:29,120 - api_client - INFO - Fetching graduating tokens...
+2025-08-20 18:22:29,120 - api_client - INFO - Making API request to: https://steep-thunder-1d39.vapexmeli1.workers.dev/?category=graduating&sortField=bondingCurve&sortDirection=DESC&pageSize=3 (attempt 1)
+2025-08-20 18:22:29,527 - api_client - INFO - API request successful: 200
+2025-08-20 18:22:29,527 - api_client - INFO - Found 2 graduating tokens
+2025-08-20 18:22:29,527 - api_client - INFO - Fetching graduated tokens...
+2025-08-20 18:22:29,528 - api_client - INFO - Making API request to: https://steep-thunder-1d39.vapexmeli1.workers.dev/?category=graduated&sortField=lastTradeAt&sortDirection=DESC&pageSize=2 (attempt 1)
+2025-08-20 18:22:29,691 - api_client - INFO - API request successful: 200
+2025-08-20 18:22:29,691 - api_client - INFO - Found 2 graduated tokens
+2025-08-20 18:22:29,691 - api_client - INFO - Successfully processed 4 unique tokens
+2025-08-20 18:22:29,692 - __main__ - INFO - API connection successful. Found 4 tokens
+2025-08-20 18:22:29,692 - __main__ - INFO - Sending initial test message...
+2025-08-20 18:22:29,692 - telegram_bot - INFO - Fetching trending tokens data...
+2025-08-20 18:22:29,692 - api_client - INFO - Fetching graduating tokens...
+2025-08-20 18:22:29,692 - api_client - INFO - Making API request to: https://steep-thunder-1d39.vapexmeli1.workers.dev/?category=graduating&sortField=bondingCurve&sortDirection=DESC&pageSize=3 (attempt 1)
+2025-08-20 18:22:29,869 - api_client - INFO - API request successful: 200
+2025-08-20 18:22:29,869 - api_client - INFO - Found 2 graduating tokens
+2025-08-20 18:22:29,869 - api_client - INFO - Fetching graduated tokens...
+2025-08-20 18:22:29,869 - api_client - INFO - Making API request to: https://steep-thunder-1d39.vapexmeli1.workers.dev/?category=graduated&sortField=lastTradeAt&sortDirection=DESC&pageSize=2 (attempt 1)
+2025-08-20 18:22:30,032 - api_client - INFO - API request successful: 200
+2025-08-20 18:22:30,032 - api_client - INFO - Found 2 graduated tokens
+2025-08-20 18:22:30,032 - api_client - INFO - Successfully processed 4 unique tokens
+2025-08-20 18:22:30,032 - api_client - INFO - Fetching bonding curve tokens...
+2025-08-20 18:22:30,032 - api_client - INFO - Making API request to: https://steep-thunder-1d39.vapexmeli1.workers.dev/?category=graduating&sortField=bondingCurve&sortDirection=DESC&pageSize=2 (attempt 1)
+2025-08-20 18:22:30,197 - api_client - INFO - API request successful: 200
+2025-08-20 18:22:30,197 - api_client - INFO - Found 2 bonding curve tokens
+2025-08-20 18:22:30,197 - api_client - INFO - Successfully processed 2 bonding curve tokens
+2025-08-20 18:22:30,198 - telegram_bot - INFO - No existing message found, sending initial post with image...
+2025-08-20 18:22:30,198 - telegram_bot - ERROR - Unexpected error sending photo: cannot import name 'InputFile' from 'telegram' (unknown location)
+2025-08-20 18:22:30,198 - telegram_bot - INFO - Falling back to text-only message...
+2025-08-20 18:22:30,758 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8475181976:AAF0JjRZvSW6TLdHQqGOs1po7v4vwJwKTKk/sendMessage "HTTP/1.1 200 OK"
+2025-08-20 18:22:30,759 - telegram_bot - INFO - Message sent successfully to @blast_trendings, ID: 32
+2025-08-20 18:22:30,759 - telegram_bot - INFO - Successfully updated message with 4 tokens
+2025-08-20 18:22:30,759 - __main__ - INFO - Starting automated scheduler...
+2025-08-20 18:22:30,760 - scheduler - INFO - Starting bot scheduler...
+2025-08-20 18:22:31,095 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8475181976:AAF0JjRZvSW6TLdHQqGOs1po7v4vwJwKTKk/sendMessage "HTTP/1.1 200 OK"
+2025-08-20 18:22:31,096 - telegram_bot - INFO - Message sent successfully to @blast_trendings, ID: 33
+2025-08-20 18:22:31,096 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2025-08-20 18:22:31,096 - scheduler - INFO - Scheduled job added: trending_update_interval
+2025-08-20 18:22:31,097 - scheduler - INFO - Sending immediate update...
+2025-08-20 18:22:31,097 - telegram_bot - INFO - Fetching trending tokens data...
+2025-08-20 18:22:31,097 - api_client - INFO - Fetching graduating tokens...
+2025-08-20 18:22:31,097 - api_client - INFO - Making API request to: https://steep-thunder-1d39.vapexmeli1.workers.dev/?category=graduating&sortField=bondingCurve&sortDirection=DESC&pageSize=3 (attempt 1)
+2025-08-20 18:22:31,261 - api_client - INFO - API request successful: 200
+2025-08-20 18:22:31,262 - api_client - INFO - Found 2 graduating tokens
+2025-08-20 18:22:31,262 - api_client - INFO - Fetching graduated tokens...
+2025-08-20 18:22:31,262 - api_client - INFO - Making API request to: https://steep-thunder-1d39.vapexmeli1.workers.dev/?category=graduated&sortField=lastTradeAt&sortDirection=DESC&pageSize=2 (attempt 1)
+2025-08-20 18:22:31,432 - api_client - INFO - API request successful: 200
+2025-08-20 18:22:31,432 - api_client - INFO - Found 2 graduated tokens
+2025-08-20 18:22:31,432 - api_client - INFO - Successfully processed 4 unique tokens
+2025-08-20 18:22:31,432 - api_client - INFO - Fetching bonding curve tokens...
+2025-08-20 18:22:31,432 - api_client - INFO - Making API request to: https://steep-thunder-1d39.vapexmeli1.workers.dev/?category=graduating&sortField=bondingCurve&sortDirection=DESC&pageSize=2 (attempt 1)
+2025-08-20 18:22:31,621 - api_client - INFO - API request successful: 200
+2025-08-20 18:22:31,621 - api_client - INFO - Found 2 bonding curve tokens
+2025-08-20 18:22:31,621 - api_client - INFO - Successfully processed 2 bonding curve tokens
+2025-08-20 18:22:31,939 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8475181976:AAF0JjRZvSW6TLdHQqGOs1po7v4vwJwKTKk/editMessageText "HTTP/1.1 200 OK"
+2025-08-20 18:22:31,940 - telegram_bot - INFO - Message edited successfully, ID: 33
+2025-08-20 18:22:31,940 - telegram_bot - INFO - Successfully updated message with 4 tokens
+2025-08-20 18:22:31,941 - apscheduler.scheduler - INFO - Added job "Trending Tokens Update" to job store "default"
+2025-08-20 18:22:31,941 - apscheduler.scheduler - INFO - Scheduler started
+2025-08-20 18:22:31,941 - scheduler - INFO - Scheduler started successfully
+2025-08-20 18:22:31,941 - scheduler - INFO - Next update scheduled for: 2025-08-20 18:23:31 UTC
